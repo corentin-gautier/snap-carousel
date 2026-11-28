@@ -44,7 +44,7 @@ main {
   counter-reset: section;
 }
 
-.sec-head .section-title::before {
+.sec-head [section-title]::before {
   content: counter(section, decimal-leading-zero);
   content: counter(section, decimal-leading-zero) / "";
   counter-increment: section;
@@ -155,12 +155,12 @@ pre.is-folded {
     letter-spacing: -0.02em;
   }
 
-  p:not(.tag) {
+  p:not([tag]) {
     color: var(--muted);
     font-size: var(--t-small);
   }
 
-  .tag {
+  [tag] {
     margin-top: auto;
 
     code {
