@@ -7,52 +7,10 @@ button {
   cursor: pointer;
 }
 
-// Hero
+// Hero: the shared hero (ds.css), only the links' spacing here
 
-.hero {
-  position: relative;
-  padding-top: clamp(3rem, calc(6.7 * var(--vw)), 6rem);
-}
-
-.hero__kicker,
-.hero__title {
-  position: relative;
-}
-
-.hero__kicker {
-  margin-bottom: 1.25rem;
-}
-
-.hero__facts {
-  margin-top: clamp(2.5rem, calc(5 * var(--vw)), 4.5rem);
-}
-
-.hero__text {
-  position: relative;
-  margin-top: 2rem;
-  font-size: 1.2rem;
-  line-height: 1.5;
-
-  .links {
-    margin-top: 1.25rem;
-  }
-}
-
-// Sections: a mono number over each title
-
-main {
-  counter-reset: section;
-}
-
-.sec-head [section-title]::before {
-  content: counter(section, decimal-leading-zero);
-  content: counter(section, decimal-leading-zero) / "";
-  counter-increment: section;
-  display: block;
-  margin-bottom: 1rem;
-  color: var(--accent);
-  font: var(--t-tag)/1 var(--mono);
-  letter-spacing: 0.08em;
+.hero__text .links {
+  margin-top: 1.25rem;
 }
 
 .sec-head .links {
@@ -170,8 +128,10 @@ pre.is-folded {
 }
 
 @media (min-width: 62rem) {
+  // Under the facts, on the left: the column 7 axis holds the Ko-fi band's text
   .hero__text {
     grid-column: 1 / 7;
+    margin-top: 2rem;
   }
 
   .example__head {
