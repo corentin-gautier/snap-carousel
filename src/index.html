@@ -97,7 +97,6 @@
   <main id="content">
 
     <section class="hero section grid">
-      <svg class="hero__waves" data-waves></svg>
       <p class="hero__kicker tag">snap-carousel.js · custom element · MIT</p>
       <h1 class="hero__title display">Snap <span class="mark">Carousel</span></h1>
 
@@ -1463,158 +1462,120 @@ import { PagerFeature, pager } from 'snap-carousel.js/features/pager';</code></p
         <p>Complete list of available carousel options and their descriptions</p>
       </div>
 
-      <ul class="rows options">
+      <ul class="options">
         <li>
-          <div class="row__head"><h3 class="row__title"><code>displayed</code></h3></div>
-          <div class="row__body">
-            <ul class="chips"><li>number</li></ul>
-            <p>Number of items visible in the viewport at once.</p>
-            <p class="tag">Default: <code>1</code></p>
-          </div>
+          <h3><code>displayed</code></h3>
+          <ul class="chips"><li>number</li></ul>
+          <p>Number of items visible in the viewport at once.</p>
+          <p class="tag">Default: <code>1</code></p>
         </li>
         <li>
-          <div class="row__head"><h3 class="row__title"><code>per-page</code></h3></div>
-          <div class="row__body">
-            <ul class="chips"><li>number</li></ul>
-            <p>Number of items to scroll per navigation action.</p>
-            <p class="tag">Default: <code>1</code></p>
-          </div>
+          <h3><code>per-page</code></h3>
+          <ul class="chips"><li>number</li></ul>
+          <p>Number of items to scroll per navigation action.</p>
+          <p class="tag">Default: <code>1</code></p>
         </li>
         <li>
-          <div class="row__head"><h3 class="row__title"><code>gap</code></h3></div>
-          <div class="row__body">
-            <ul class="chips"><li>string</li></ul>
-            <p>Space between carousel items (CSS units, e.g., "1rem", "16px").</p>
-            <p class="tag">Default: <code>"0"</code></p>
-          </div>
+          <h3><code>gap</code></h3>
+          <ul class="chips"><li>string</li></ul>
+          <p>Space between carousel items (CSS units, e.g., "1rem", "16px").</p>
+          <p class="tag">Default: <code>"0"</code></p>
         </li>
         <li>
-          <div class="row__head"><h3 class="row__title"><code>padding</code></h3></div>
-          <div class="row__body">
-            <ul class="chips"><li>string</li></ul>
-            <p>Inline Padding around the carousel viewport (CSS units, you can specify both left and right padding e.g., "0px 4rem").</p>
-            <p class="tag">Default: <code>"0"</code></p>
-          </div>
+          <h3><code>padding</code></h3>
+          <ul class="chips"><li>string</li></ul>
+          <p>Inline Padding around the carousel viewport (CSS units, you can specify both left and right padding e.g., "0px 4rem").</p>
+          <p class="tag">Default: <code>"0"</code></p>
         </li>
         <li>
-          <div class="row__head"><h3 class="row__title"><code>controls</code></h3></div>
-          <div class="row__body">
-            <ul class="chips"><li>boolean</li></ul>
-            <p>Show previous/next navigation buttons.</p>
-            <p class="tag">Default: <code>false</code></p>
-          </div>
+          <h3><code>controls</code></h3>
+          <ul class="chips"><li>boolean</li></ul>
+          <p>Show previous/next navigation buttons.</p>
+          <p class="tag">Default: <code>false</code></p>
         </li>
         <li>
-          <div class="row__head"><h3 class="row__title"><code>nav</code></h3></div>
-          <div class="row__body">
-            <ul class="chips"><li>boolean</li></ul>
-            <p>Show navigation dots for direct slide access.</p>
-            <p class="tag">Default: <code>false</code></p>
-          </div>
+          <h3><code>nav</code></h3>
+          <ul class="chips"><li>boolean</li></ul>
+          <p>Show navigation dots for direct slide access.</p>
+          <p class="tag">Default: <code>false</code></p>
         </li>
         <li>
-          <div class="row__head"><h3 class="row__title"><code>pager</code></h3></div>
-          <div class="row__body">
-            <ul class="chips"><li>boolean</li></ul>
-            <p>Show current/total slides counter (e.g., "1 / 5").</p>
-            <p class="tag">Default: <code>false</code></p>
-          </div>
+          <h3><code>pager</code></h3>
+          <ul class="chips"><li>boolean</li></ul>
+          <p>Show current/total slides counter (e.g., "1 / 5").</p>
+          <p class="tag">Default: <code>false</code></p>
         </li>
         <li>
-          <div class="row__head"><h3 class="row__title"><code>prev-label</code></h3></div>
-          <div class="row__body">
-            <ul class="chips"><li>string</li></ul>
-            <p>Text and accessible name of the default previous button. <a href="#localized-labels">Example</a>.</p>
-            <p class="tag">Default: <code>"Previous"</code></p>
-          </div>
+          <h3><code>prev-label</code></h3>
+          <ul class="chips"><li>string</li></ul>
+          <p>Text and accessible name of the default previous button. <a href="#localized-labels">Example</a>.</p>
+          <p class="tag">Default: <code>"Previous"</code></p>
         </li>
         <li>
-          <div class="row__head"><h3 class="row__title"><code>next-label</code></h3></div>
-          <div class="row__body">
-            <ul class="chips"><li>string</li></ul>
-            <p>Text and accessible name of the default next button.</p>
-            <p class="tag">Default: <code>"Next"</code></p>
-          </div>
+          <h3><code>next-label</code></h3>
+          <ul class="chips"><li>string</li></ul>
+          <p>Text and accessible name of the default next button.</p>
+          <p class="tag">Default: <code>"Next"</code></p>
         </li>
         <li>
-          <div class="row__head"><h3 class="row__title"><code>pager-separator</code></h3></div>
-          <div class="row__body">
-            <ul class="chips"><li>string</li></ul>
-            <p>Text between the current and total page numbers of the pager, e.g. <code>" of "</code>.</p>
-            <p class="tag">Default: <code>" / "</code></p>
-          </div>
+          <h3><code>pager-separator</code></h3>
+          <ul class="chips"><li>string</li></ul>
+          <p>Text between the current and total page numbers of the pager, e.g. <code>" of "</code>.</p>
+          <p class="tag">Default: <code>" / "</code></p>
         </li>
         <li>
-          <div class="row__head"><h3 class="row__title"><code>loop</code></h3></div>
-          <div class="row__body">
-            <ul class="chips"><li>boolean</li></ul>
-            <p>Wrap from the last page to the first and back. Without it, navigation stops at the ends (autoplay still rewinds).</p>
-            <p class="tag">Default: <code>false</code></p>
-          </div>
+          <h3><code>loop</code></h3>
+          <ul class="chips"><li>boolean</li></ul>
+          <p>Wrap from the last page to the first and back. Without it, navigation stops at the ends (autoplay still rewinds).</p>
+          <p class="tag">Default: <code>false</code></p>
         </li>
         <li>
-          <div class="row__head"><h3 class="row__title"><code>autoplay</code></h3></div>
-          <div class="row__body">
-            <ul class="chips"><li>number</li></ul>
-            <p>Autoplay interval in milliseconds (0 to disable).</p>
-            <p class="tag">Default: <code>0</code></p>
-          </div>
+          <h3><code>autoplay</code></h3>
+          <ul class="chips"><li>number</li></ul>
+          <p>Autoplay interval in milliseconds (0 to disable).</p>
+          <p class="tag">Default: <code>0</code></p>
         </li>
         <li>
-          <div class="row__head"><h3 class="row__title"><code>use-pause</code></h3></div>
-          <div class="row__body">
-            <ul class="chips"><li>boolean</li></ul>
-            <p>Pause autoplay on hover and while the carousel has focus.</p>
-            <p class="tag">Default: <code>true</code></p>
-          </div>
+          <h3><code>use-pause</code></h3>
+          <ul class="chips"><li>boolean</li></ul>
+          <p>Pause autoplay on hover and while the carousel has focus.</p>
+          <p class="tag">Default: <code>true</code></p>
         </li>
         <li>
-          <div class="row__head"><h3 class="row__title"><code>behavior</code></h3></div>
-          <div class="row__body">
-            <ul class="chips"><li>string</li></ul>
-            <p>Scroll behavior ("smooth" or "auto").</p>
-            <p class="tag">Default: <code>"smooth"</code></p>
-          </div>
+          <h3><code>behavior</code></h3>
+          <ul class="chips"><li>string</li></ul>
+          <p>Scroll behavior ("smooth" or "auto").</p>
+          <p class="tag">Default: <code>"smooth"</code></p>
         </li>
         <li>
-          <div class="row__head"><h3 class="row__title"><code>stop</code></h3></div>
-          <div class="row__body">
-            <ul class="chips"><li>boolean</li></ul>
-            <p>Force stopping at each step. (scroll-snap-stop: always)</p>
-            <p class="tag">Default: <code>false</code></p>
-          </div>
+          <h3><code>stop</code></h3>
+          <ul class="chips"><li>boolean</li></ul>
+          <p>Force stopping at each step. (scroll-snap-stop: always)</p>
+          <p class="tag">Default: <code>false</code></p>
         </li>
         <li>
-          <div class="row__head"><h3 class="row__title"><code>vertical</code></h3></div>
-          <div class="row__body">
-            <ul class="chips"><li>boolean</li></ul>
-            <p>Enable vertical scrolling mode instead of horizontal.</p>
-            <p class="tag">Default: <code>false</code></p>
-          </div>
+          <h3><code>vertical</code></h3>
+          <ul class="chips"><li>boolean</li></ul>
+          <p>Enable vertical scrolling mode instead of horizontal.</p>
+          <p class="tag">Default: <code>false</code></p>
         </li>
         <li>
-          <div class="row__head"><h3 class="row__title"><code>responsive</code></h3></div>
-          <div class="row__body">
-            <ul class="chips"><li>array</li></ul>
-            <p>Settings applied above a viewport width (e.g., responsive='[{"breakpoint": "1024", "settings": {"displayed": "2"}}]'). Option names are camelCase inside settings, e.g. <code>perPage</code>, <code>prevLabel</code>.</p>
-            <p class="tag">Default: <code>[]</code></p>
-          </div>
+          <h3><code>responsive</code></h3>
+          <ul class="chips"><li>array</li></ul>
+          <p>Settings applied above a viewport width (e.g., responsive='[{"breakpoint": "1024", "settings": {"displayed": "2"}}]'). Option names are camelCase inside settings, e.g. <code>perPage</code>, <code>prevLabel</code>.</p>
+          <p class="tag">Default: <code>[]</code></p>
         </li>
         <li>
-          <div class="row__head"><h3 class="row__title"><code>scrollbar</code></h3></div>
-          <div class="row__body">
-            <ul class="chips"><li>boolean</li></ul>
-            <p>Show scrollbar.</p>
-            <p class="tag">Default: <code>false</code></p>
-          </div>
+          <h3><code>scrollbar</code></h3>
+          <ul class="chips"><li>boolean</li></ul>
+          <p>Show scrollbar.</p>
+          <p class="tag">Default: <code>false</code></p>
         </li>
         <li>
-          <div class="row__head"><h3 class="row__title"><code>sync</code></h3></div>
-          <div class="row__body">
-            <ul class="chips"><li>string</li></ul>
-            <p>CSS selector for the carousel to sync with.</p>
-            <p class="tag">Default: <code>null</code></p>
-          </div>
+          <h3><code>sync</code></h3>
+          <ul class="chips"><li>string</li></ul>
+          <p>CSS selector for the carousel to sync with.</p>
+          <p class="tag">Default: <code>null</code></p>
         </li>
       </ul>
     </section>
