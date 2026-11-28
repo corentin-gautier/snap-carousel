@@ -66,7 +66,7 @@
       "license": "https://opensource.org/licenses/MIT"
     }
   </script>
-  <script type="module" crossorigin src="./assets/index-6GxGCZml.js"></script>
+  <script type="module" crossorigin src="./assets/index-FwsMfUFB.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index.css">
 </head>
 
@@ -100,7 +100,7 @@
     <section class="hero section grid">
       <p class="hero__kicker tag">snap-carousel.js · custom element · MIT</p>
       <h1 class="hero__title display">Snap <span class="mark">Carousel</span></h1>
-      <svg class="hero__waves" data-waves="slides"></svg>
+      <svg class="hero__waves" data-waves="snap"></svg>
 
       <ul class="hero__facts facts">
         <li><span class="tag">core</span><strong>4 kB gzip</strong></li>
@@ -209,23 +209,25 @@
       </div>
 
       <article class="example" id="product-showcase">
-        <div class="example__head">
-          <h3 class="example__title">Product Showcase</h3>
-          <p class="small muted">Responsive product grid with loop</p>
-        </div>
-        <div class="example__body prose">
-          <pre><code class="language-html">&lt;snap-carousel
-  displayed="1"
-  per-page="1"
-  gap="1rem"
-  padding="2rem"
-  controls
-  nav
-  loop
-  responsive='[{"breakpoint": 768, "settings": {"displayed": 3, "perPage": 2}}]'
-&gt;
-...
-&lt;/snap-carousel&gt;</code></pre>
+        <div class="example__top">
+          <div class="example__head">
+            <h3 class="example__title">Product Showcase</h3>
+            <p class="small muted">Responsive product grid with loop</p>
+          </div>
+          <div class="example__body prose">
+            <pre><code class="language-html">&lt;snap-carousel
+    displayed="1"
+    per-page="1"
+    gap="1rem"
+    padding="2rem"
+    controls
+    nav
+    loop
+    responsive='[{"breakpoint": 768, "settings": {"displayed": 3, "perPage": 2}}]'
+  &gt;
+  ...
+  &lt;/snap-carousel&gt;</code></pre>
+          </div>
         </div>
         <snap-carousel displayed="1" per-page="1" gap="1rem" padding="2rem" controls nav loop
           responsive='[{"breakpoint": 768, "settings": {"displayed": 3, "perPage": 2}}]'>
@@ -283,21 +285,23 @@
       </article>
 
       <article class="example" id="testimonials">
-        <div class="example__head">
-          <h3 class="example__title">Testimonials</h3>
-          <p class="small muted">Auto-playing testimonials with pause on hover</p>
-        </div>
-        <div class="example__body prose">
-          <pre><code class="language-html">&lt;snap-carousel
-  displayed="1"
-  gap="2rem"
-  controls
-  nav
-  autoplay="5000"
-  use-pause
-&gt;
-...
-&lt;/snap-carousel&gt;</code></pre>
+        <div class="example__top">
+          <div class="example__head">
+            <h3 class="example__title">Testimonials</h3>
+            <p class="small muted">Auto-playing testimonials with pause on hover</p>
+          </div>
+          <div class="example__body prose">
+            <pre><code class="language-html">&lt;snap-carousel
+    displayed="1"
+    gap="2rem"
+    controls
+    nav
+    autoplay="5000"
+    use-pause
+  &gt;
+  ...
+  &lt;/snap-carousel&gt;</code></pre>
+          </div>
         </div>
         <snap-carousel displayed="1" gap="2rem" controls nav autoplay="5000" use-pause>
           <ul slot="scroller">
@@ -342,17 +346,19 @@
       </article>
 
       <article class="example" id="image-gallery">
-        <div class="example__head">
-          <h3 class="example__title">Image Gallery</h3>
-          <p class="small muted">Full-width gallery with captions</p>
-        </div>
-        <div class="example__body prose">
-          <pre><code class="language-html">&lt;snap-carousel
-  displayed="1"
-  nav
-&gt;
-...
-&lt;/snap-carousel&gt;</code></pre>
+        <div class="example__top">
+          <div class="example__head">
+            <h3 class="example__title">Image Gallery</h3>
+            <p class="small muted">Full-width gallery with captions</p>
+          </div>
+          <div class="example__body prose">
+            <pre><code class="language-html">&lt;snap-carousel
+    displayed="1"
+    nav
+  &gt;
+  ...
+  &lt;/snap-carousel&gt;</code></pre>
+          </div>
         </div>
         <snap-carousel displayed="1" nav class="gallery">
           <ul slot="scroller">
@@ -385,22 +391,24 @@
       </article>
 
       <article class="example" id="real-estate-listings">
-        <div class="example__head">
-          <h3 class="example__title">Real Estate Listings</h3>
-          <p class="small muted">Property showcase with detailed information cards</p>
-        </div>
-        <div class="example__body prose">
-          <pre><code class="language-html">&lt;snap-carousel
-  displayed="1"
-  per-page="1"
-  gap="2rem"
-  controls
-  nav
-  class="property-listings"
-  responsive='[{"breakpoint": 768, "settings": {"displayed": 2}}]'
-&gt;
-...
-&lt;/snap-carousel&gt;</code></pre>
+        <div class="example__top">
+          <div class="example__head">
+            <h3 class="example__title">Real Estate Listings</h3>
+            <p class="small muted">Property showcase with detailed information cards</p>
+          </div>
+          <div class="example__body prose">
+            <pre><code class="language-html">&lt;snap-carousel
+    displayed="1"
+    per-page="1"
+    gap="2rem"
+    controls
+    nav
+    class="property-listings"
+    responsive='[{"breakpoint": 768, "settings": {"displayed": 2}}]'
+  &gt;
+  ...
+  &lt;/snap-carousel&gt;</code></pre>
+          </div>
         </div>
         <snap-carousel displayed="1" per-page="1" gap="2rem" controls nav class="property-listings"
           responsive='[{"breakpoint": 768, "settings": {"displayed": 2}}]'>
@@ -479,22 +487,24 @@
       </article>
 
       <article class="example" id="product-comparison">
-        <div class="example__head">
-          <h3 class="example__title">Product Comparison</h3>
-          <p class="small muted">Multi-row feature comparison with sticky headers</p>
-        </div>
-        <div class="example__body prose">
-          <pre><code class="language-html">&lt;snap-carousel
-  displayed="1"
-  per-page="1"
-  gap="2rem"
-  controls
-  nav
-  class="comparison-table"
-  responsive='[{"breakpoint": 768, "settings": {"displayed": 3}}]'
-&gt;
-...
-&lt;/snap-carousel&gt;</code></pre>
+        <div class="example__top">
+          <div class="example__head">
+            <h3 class="example__title">Product Comparison</h3>
+            <p class="small muted">Multi-row feature comparison with sticky headers</p>
+          </div>
+          <div class="example__body prose">
+            <pre><code class="language-html">&lt;snap-carousel
+    displayed="1"
+    per-page="1"
+    gap="2rem"
+    controls
+    nav
+    class="comparison-table"
+    responsive='[{"breakpoint": 768, "settings": {"displayed": 3}}]'
+  &gt;
+  ...
+  &lt;/snap-carousel&gt;</code></pre>
+          </div>
         </div>
         <snap-carousel displayed="1" per-page="1" gap="2rem" controls nav class="comparison-table"
           responsive='[{"breakpoint": 768, "settings": {"displayed": 3}}]'>
@@ -617,23 +627,25 @@
       </article>
 
       <article class="example" id="film-showcase">
-        <div class="example__head">
-          <h3 class="example__title">Film Showcase</h3>
-          <p class="small muted">Netflix-style movie carousel with hover details</p>
-        </div>
-        <div class="example__body prose">
-          <pre><code class="language-html">&lt;snap-carousel
-    displayed="1"
-    per-page="1"
-    gap="1rem"
-    padding="0 2rem"
-    controls
-    nav
-    class="film-carousel"
-    responsive='[{"breakpoint": 768, "settings": {"displayed": 3, "perPage": 3}}]'
-&gt;
-...
-&lt;/snap-carousel&gt;</code></pre>
+        <div class="example__top">
+          <div class="example__head">
+            <h3 class="example__title">Film Showcase</h3>
+            <p class="small muted">Netflix-style movie carousel with hover details</p>
+          </div>
+          <div class="example__body prose">
+            <pre><code class="language-html">&lt;snap-carousel
+      displayed="1"
+      per-page="1"
+      gap="1rem"
+      padding="0 2rem"
+      controls
+      nav
+      class="film-carousel"
+      responsive='[{"breakpoint": 768, "settings": {"displayed": 3, "perPage": 3}}]'
+  &gt;
+  ...
+  &lt;/snap-carousel&gt;</code></pre>
+          </div>
         </div>
         <snap-carousel displayed="1" per-page="1" gap="1rem" padding="0 2rem" controls nav class="film-carousel"
           responsive='[{"breakpoint": 768, "settings": {"displayed": 3, "perPage": 3}}]'>
@@ -901,151 +913,153 @@
       </article>
 
       <article class="example" id="customization">
-        <div class="example__head">
-          <h3 class="example__title">Custom Navigation & additional options</h3>
-          <p class="small muted">Showcase of customized navigation styles and additional options</p>
-        </div>
-        <div class="example__body prose">
-          <pre><code class="language-html">&lt;snap-carousel
-    displayed="1"
-    controls
-    nav
-    pager
-    pager-separator=" OF "
-    scrollbar
-    vertical
-    stop
-    class="custom-nav-carousel"
-    style="height: 400px;"
-&gt;
-  &lt;style&gt;
-    .custom-pagination {
-      gap: .7rem;
-      display: flex;
-      position: absolute;
-      bottom: 1rem;
-      width: 100%;
-      justify-content: center;
-    }
-
-    .custom-pagination button {
-      font-size: 0;
-      border: none;
-      padding: 20px 0;
-      background: transparent;
-      cursor: pointer;
-    }
-
-    .custom-pagination button::after {
-      content: '';
-      display: block;
-      width: 3rem;
-      height: 0.3rem;
-      padding: 0;
-      border-radius: 0;
-      background: rgb(0 0 0 / 0.2);
-      transition: all 0.3s ease;
-      font-size: 0px;
-      transform: translateY(2px);
-    }
-
-    .custom-pagination [aria-current="true"]::after {
-      background: var(--accent);
-    }
-
-    .custom-pagination button:hover::after {
-      background: var(--on-accent);
-      transform: none;
-    }
-
-    .custom-nav-carousel::part(next-button) {
-      position: absolute;
-      right: 1rem;
-      top: 50%;
-      transform: translateY(-50%);
-    }
-
-    .custom-nav-button {
-      border-radius: 30px;
-      pointer-events: auto;
-      background: var(--accent);
-      color: var(--on-accent);
-      padding: 8px;
-
-      position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-      border: none;
-      left: 1rem;
-    }
-
-    .custom-nav-button[disabled] {
-      opacity: 0.5;
-      cursor: not-allowed;
-    }
-
-    .custom-nav-button:hover {
-      scale: 1.1;
-    }
-
-    .custom-nav-button[modifier="2"] {
-      transform: translateY(50px);
-    }
-
-    .custom-nav-carousel::part(pager) {
-      position: absolute;
-      top: 1rem;
-      right: 1rem;
-      background: var(--bg);
-      padding: 0.5rem 1rem;
-      margin: 0;
-    }
-
-    .custom-nav-carousel::part(current) {
-      font-size: 2rem;
-    }
-
-    .custom-nav-carousel::part(buttons) {
-      margin: 0;
-    }
-
-    /* Only show the icon of the next button, it keeps "Next" as accessible name */
-    .custom-nav-carousel::part(next-label) {
-      display: none;
-    }
-  &lt;/style&gt;
-  &lt;ul slot="scroller"&gt;
-    &lt;li style="position: sticky;left: 0;top: 0;"&gt;
-      &lt;div style="background: var(--accent); color: var(--on-accent); padding: 1rem;position: absolute;width: 200px;top:2rem;left:2rem;"&gt;
-        This item is not counted as a slide
-      &lt;/div&gt;
-    &lt;/li&gt;
-    &lt;li&gt;
-      &lt;div class="nav-demo-slide"&gt;
-        &lt;h3&gt;Custom Navigation Demo&lt;/h3&gt;
-        &lt;p&gt;Showcasing different navigation styles&lt;/p&gt;
-      &lt;/div&gt;
-    &lt;/li&gt;
-  &lt;/ul&gt;
-
-  &lt;div slot="pagination" class="custom-pagination"&gt;
-    &lt;!-- buttons will be added here automatically --&gt;
-  &lt;/div&gt;
-
-  &lt;!-- Change the default prev button by a custom one --&gt;
-  &lt;button slot="prev-buttons" class="custom-nav-button" direction="prev"&gt;
-    &lt;svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"&gt;&lt;path d="M220-240v-480h80v480h-80Zm520 0L380-480l360-240v480Zm-80-240Zm0 90v-180l-136 90 136 90Z"/&gt;&lt;/svg&gt;
-  &lt;/button&gt;
-
-  &lt;!-- Add a completely custom prev button which goes back 2 slides --&gt;
-  &lt;button slot="prev-buttons" class="custom-nav-button" direction="prev" modifier="2"&gt;Prev (x2)&lt;/button&gt;
-
-  &lt;!-- Change the next button icon --&gt;
-  &lt;span slot="next-icon"&gt;
-    &lt;svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"&gt;&lt;path d="M660-240v-480h80v480h-80Zm-440 0v-480l360 240-360 240Zm80-240Zm0 90 136-90-136-90v180Z"/&gt;&lt;/svg&gt;
-  &lt;/span&gt;
-
-&lt;/snap-carousel&gt;</code></pre>
+        <div class="example__top">
+          <div class="example__head">
+            <h3 class="example__title">Custom Navigation & additional options</h3>
+            <p class="small muted">Showcase of customized navigation styles and additional options</p>
+          </div>
+          <div class="example__body prose">
+            <pre><code class="language-html">&lt;snap-carousel
+      displayed="1"
+      controls
+      nav
+      pager
+      pager-separator=" OF "
+      scrollbar
+      vertical
+      stop
+      class="custom-nav-carousel"
+      style="height: 400px;"
+  &gt;
+    &lt;style&gt;
+      .custom-pagination {
+        gap: .7rem;
+        display: flex;
+        position: absolute;
+        bottom: 1rem;
+        width: 100%;
+        justify-content: center;
+      }
+  
+      .custom-pagination button {
+        font-size: 0;
+        border: none;
+        padding: 20px 0;
+        background: transparent;
+        cursor: pointer;
+      }
+  
+      .custom-pagination button::after {
+        content: '';
+        display: block;
+        width: 3rem;
+        height: 0.3rem;
+        padding: 0;
+        border-radius: 0;
+        background: rgb(0 0 0 / 0.2);
+        transition: all 0.3s ease;
+        font-size: 0px;
+        transform: translateY(2px);
+      }
+  
+      .custom-pagination [aria-current="true"]::after {
+        background: var(--accent);
+      }
+  
+      .custom-pagination button:hover::after {
+        background: var(--on-accent);
+        transform: none;
+      }
+  
+      .custom-nav-carousel::part(next-button) {
+        position: absolute;
+        right: 1rem;
+        top: 50%;
+        transform: translateY(-50%);
+      }
+  
+      .custom-nav-button {
+        border-radius: 30px;
+        pointer-events: auto;
+        background: var(--accent);
+        color: var(--on-accent);
+        padding: 8px;
+  
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        border: none;
+        left: 1rem;
+      }
+  
+      .custom-nav-button[disabled] {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+  
+      .custom-nav-button:hover {
+        scale: 1.1;
+      }
+  
+      .custom-nav-button[modifier="2"] {
+        transform: translateY(50px);
+      }
+  
+      .custom-nav-carousel::part(pager) {
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        background: var(--bg);
+        padding: 0.5rem 1rem;
+        margin: 0;
+      }
+  
+      .custom-nav-carousel::part(current) {
+        font-size: 2rem;
+      }
+  
+      .custom-nav-carousel::part(buttons) {
+        margin: 0;
+      }
+  
+      /* Only show the icon of the next button, it keeps "Next" as accessible name */
+      .custom-nav-carousel::part(next-label) {
+        display: none;
+      }
+    &lt;/style&gt;
+    &lt;ul slot="scroller"&gt;
+      &lt;li style="position: sticky;left: 0;top: 0;"&gt;
+        &lt;div style="background: var(--accent); color: var(--on-accent); padding: 1rem;position: absolute;width: 200px;top:2rem;left:2rem;"&gt;
+          This item is not counted as a slide
+        &lt;/div&gt;
+      &lt;/li&gt;
+      &lt;li&gt;
+        &lt;div class="nav-demo-slide"&gt;
+          &lt;h3&gt;Custom Navigation Demo&lt;/h3&gt;
+          &lt;p&gt;Showcasing different navigation styles&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/li&gt;
+    &lt;/ul&gt;
+  
+    &lt;div slot="pagination" class="custom-pagination"&gt;
+      &lt;!-- buttons will be added here automatically --&gt;
+    &lt;/div&gt;
+  
+    &lt;!-- Change the default prev button by a custom one --&gt;
+    &lt;button slot="prev-buttons" class="custom-nav-button" direction="prev"&gt;
+      &lt;svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"&gt;&lt;path d="M220-240v-480h80v480h-80Zm520 0L380-480l360-240v480Zm-80-240Zm0 90v-180l-136 90 136 90Z"/&gt;&lt;/svg&gt;
+    &lt;/button&gt;
+  
+    &lt;!-- Add a completely custom prev button which goes back 2 slides --&gt;
+    &lt;button slot="prev-buttons" class="custom-nav-button" direction="prev" modifier="2"&gt;Prev (x2)&lt;/button&gt;
+  
+    &lt;!-- Change the next button icon --&gt;
+    &lt;span slot="next-icon"&gt;
+      &lt;svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"&gt;&lt;path d="M660-240v-480h80v480h-80Zm-440 0v-480l360 240-360 240Zm80-240Zm0 90 136-90-136-90v180Z"/&gt;&lt;/svg&gt;
+    &lt;/span&gt;
+  
+  &lt;/snap-carousel&gt;</code></pre>
+          </div>
         </div>
 
         <snap-carousel scrollbar vertical stop displayed="1" controls nav pager pager-separator=" OF "
@@ -1112,22 +1126,24 @@
       </article>
 
       <article class="example" id="localized-labels">
-        <div class="example__head">
-          <h3 class="example__title">Localized Labels</h3>
-          <p class="small muted">Button text set from attributes, and changed at a breakpoint</p>
-        </div>
-        <div class="example__body prose">
-          <pre><code class="language-html">&lt;snap-carousel
-    controls
-    nav
-    prev-label="Préc."
-    next-label="Suiv."
-    responsive='[{"breakpoint": 768, "settings": {"prevLabel": "Précédent", "nextLabel": "Suivant"}}]'
-&gt;
-...
-&lt;/snap-carousel&gt;</code></pre>
-          <p>The labels are the buttons' visible text and their accessible name, in both the native and the JS version.
-            Inside <code>responsive</code> settings, options use their camelCase names.</p>
+        <div class="example__top">
+          <div class="example__head">
+            <h3 class="example__title">Localized Labels</h3>
+            <p class="small muted">Button text set from attributes, and changed at a breakpoint</p>
+          </div>
+          <div class="example__body prose">
+            <pre><code class="language-html">&lt;snap-carousel
+      controls
+      nav
+      prev-label="Préc."
+      next-label="Suiv."
+      responsive='[{"breakpoint": 768, "settings": {"prevLabel": "Précédent", "nextLabel": "Suivant"}}]'
+  &gt;
+  ...
+  &lt;/snap-carousel&gt;</code></pre>
+            <p>The labels are the buttons' visible text and their accessible name, in both the native and the JS version.
+              Inside <code>responsive</code> settings, options use their camelCase names.</p>
+          </div>
         </div>
         <snap-carousel controls nav prev-label="Préc." next-label="Suiv."
           responsive='[{"breakpoint": 768, "settings": {"prevLabel": "Précédent", "nextLabel": "Suivant"}}]'>
@@ -1148,173 +1164,181 @@
       </div>
 
       <article class="example" id="styling-versions">
-        <div class="example__head">
-          <h3 class="example__title">Two versions of the same buttons</h3>
-          <p class="small muted">The browser draws them when it can, JavaScript does otherwise</p>
-        </div>
-        <div class="example__body prose">
-          <p>In Chrome and Edge, the default prev/next buttons and nav dots are drawn by the browser with the CSS
-            carousel pseudo-elements <code>::scroll-button()</code> and <code>::scroll-marker</code>, so no JavaScript
-            is downloaded for them. Other browsers download the JS version, made of regular buttons in the carousel's
-            shadow DOM.</p>
-          <p>Both versions have the same content, placement and behaviour, but they are different elements: <strong>the
-              JS version is styled with <code>::part()</code>, the native version with the pseudo-elements</strong>. To
-            get the same look everywhere, write your styles for both.</p>
-          <p>Your browser is using: <strong data-sc-path>…</strong></p>
-          <p>Supporting browsers still use the JS version when a carousel needs something the native one can't do:</p>
-          <ul>
-            <li>custom elements in the <code>prev-buttons</code>, <code>next-buttons</code>, <code>before-prev</code>,
-              <code>after-next</code>, <code>prev-icon</code>, <code>next-icon</code> or <code>pagination</code> slots
-            </li>
-            <li><code>loop</code>, since native buttons stop at the ends</li>
-            <li><code>per-page</code> lower than the number of whole slides displayed, since native buttons move by a
-              whole view</li>
-          </ul>
+        <div class="example__top">
+          <div class="example__head">
+            <h3 class="example__title">Two versions of the same buttons</h3>
+            <p class="small muted">The browser draws them when it can, JavaScript does otherwise</p>
+          </div>
+          <div class="example__body prose">
+            <p>In Chrome and Edge, the default prev/next buttons and nav dots are drawn by the browser with the CSS
+              carousel pseudo-elements <code>::scroll-button()</code> and <code>::scroll-marker</code>, so no JavaScript
+              is downloaded for them. Other browsers download the JS version, made of regular buttons in the carousel's
+              shadow DOM.</p>
+            <p>Both versions have the same content, placement and behaviour, but they are different elements: <strong>the
+                JS version is styled with <code>::part()</code>, the native version with the pseudo-elements</strong>. To
+              get the same look everywhere, write your styles for both.</p>
+            <p>Your browser is using: <strong data-sc-path>…</strong></p>
+            <p>Supporting browsers still use the JS version when a carousel needs something the native one can't do:</p>
+            <ul>
+              <li>custom elements in the <code>prev-buttons</code>, <code>next-buttons</code>, <code>before-prev</code>,
+                <code>after-next</code>, <code>prev-icon</code>, <code>next-icon</code> or <code>pagination</code> slots
+              </li>
+              <li><code>loop</code>, since native buttons stop at the ends</li>
+              <li><code>per-page</code> lower than the number of whole slides displayed, since native buttons move by a
+                whole view</li>
+            </ul>
+          </div>
         </div>
       </article>
 
       <article class="example" id="styling-parts">
-        <div class="example__head">
-          <h3 class="example__title">1. JS version: <code>::part()</code></h3>
-          <p class="small muted">Used by Safari, Firefox, and Chrome/Edge carousels that need the JS version</p>
-        </div>
-        <div class="example__body prose">
-          <ul class="list">
-            <li><strong><code>::part(button)</code></strong> Every default button: prev, next and dots.</li>
-            <li><strong><code>::part(prev-button)</code> <code>::part(next-button)</code></strong> The prev and next buttons. Also available together as <code>::part(control-button)</code>.</li>
-            <li><strong><code>::part(prev-label)</code> <code>::part(next-label)</code></strong> The text inside the prev and next buttons. Hide it to show only a slotted icon: the button keeps its label as accessible name.</li>
-            <li><strong><code>::part(buttons)</code></strong> The row holding prev and next, a flex row with one button at each end.</li>
-            <li><strong><code>::part(nav)</code></strong> The container of the dots.</li>
-            <li><strong><code>::part(nav-button)</code></strong> Each dot, a button showing its page number.</li>
-            <li><strong><code>::part(active)</code></strong> The dot of the current page.</li>
-            <li><strong><code>::part(pager)</code></strong> The pager, with <code>::part(current)</code>, <code>::part(page-sep)</code> and <code>::part(total)</code>. The pager is always JS.</li>
-          </ul>
-          <p>States work as usual on parts: <code>::part(prev-button):disabled</code>,
-            <code>::part(nav-button):hover</code>, <code>::part(nav-button):focus-visible</code>.</p>
+        <div class="example__top">
+          <div class="example__head">
+            <h3 class="example__title">1. JS version: <code>::part()</code></h3>
+            <p class="small muted">Used by Safari, Firefox, and Chrome/Edge carousels that need the JS version</p>
+          </div>
+          <div class="example__body prose">
+            <ul class="list">
+              <li><strong><code>::part(button)</code></strong> Every default button: prev, next and dots.</li>
+              <li><strong><code>::part(prev-button)</code> <code>::part(next-button)</code></strong> The prev and next buttons. Also available together as <code>::part(control-button)</code>.</li>
+              <li><strong><code>::part(prev-label)</code> <code>::part(next-label)</code></strong> The text inside the prev and next buttons. Hide it to show only a slotted icon: the button keeps its label as accessible name.</li>
+              <li><strong><code>::part(buttons)</code></strong> The row holding prev and next, a flex row with one button at each end.</li>
+              <li><strong><code>::part(nav)</code></strong> The container of the dots.</li>
+              <li><strong><code>::part(nav-button)</code></strong> Each dot, a button showing its page number.</li>
+              <li><strong><code>::part(active)</code></strong> The dot of the current page.</li>
+              <li><strong><code>::part(pager)</code></strong> The pager, with <code>::part(current)</code>, <code>::part(page-sep)</code> and <code>::part(total)</code>. The pager is always JS.</li>
+            </ul>
+            <p>States work as usual on parts: <code>::part(prev-button):disabled</code>,
+              <code>::part(nav-button):hover</code>, <code>::part(nav-button):focus-visible</code>.</p>
+          </div>
         </div>
       </article>
 
       <article class="example" id="styling-native">
-        <div class="example__head">
-          <h3 class="example__title">2. Native version: <code>::scroll-button()</code> and <code>::scroll-marker</code></h3>
-          <p class="small muted">Used by Chrome and Edge 135+. The pseudo-elements belong to the scroller, marked with the
-            <code>snpc-s</code> attribute</p>
-        </div>
-        <div class="example__body prose">
-          <ul class="list">
-            <li><strong><code>[snpc-s]::scroll-button(*)</code></strong> Both prev and next. Target one with <code>(inline-start)</code> and <code>(inline-end)</code>, or <code>(block-start)</code> and <code>(block-end)</code> on vertical carousels.</li>
-            <li><strong><code>[snpc-s]::scroll-button(*):disabled</code></strong> A button at the start or end of the carousel.</li>
-            <li><strong><code>[snpc-s]::scroll-marker-group</code></strong> The container of the dots. <strong>Set its <code>height</code></strong>: the browser gives it size containment, so it doesn't grow with its dots. It defaults to <code>1.25rem</code>.</li>
-            <li><strong><code>[snpc-s] &gt; *::scroll-marker</code></strong> Each dot. Dots are links: add <code>box-sizing: border-box</code> and <code>text-decoration: none</code> to match a button.</li>
-            <li><strong><code>[snpc-s] &gt; *::scroll-marker:target-current</code></strong> The dot of the current page.</li>
-          </ul>
-          <p>Only the first slide of each page gets a dot, so <code>&gt; *::scroll-marker</code> is enough to target
-            them all.</p>
+        <div class="example__top">
+          <div class="example__head">
+            <h3 class="example__title">2. Native version: <code>::scroll-button()</code> and <code>::scroll-marker</code></h3>
+            <p class="small muted">Used by Chrome and Edge 135+. The pseudo-elements belong to the scroller, marked with the
+              <code>snpc-s</code> attribute</p>
+          </div>
+          <div class="example__body prose">
+            <ul class="list">
+              <li><strong><code>[snpc-s]::scroll-button(*)</code></strong> Both prev and next. Target one with <code>(inline-start)</code> and <code>(inline-end)</code>, or <code>(block-start)</code> and <code>(block-end)</code> on vertical carousels.</li>
+              <li><strong><code>[snpc-s]::scroll-button(*):disabled</code></strong> A button at the start or end of the carousel.</li>
+              <li><strong><code>[snpc-s]::scroll-marker-group</code></strong> The container of the dots. <strong>Set its <code>height</code></strong>: the browser gives it size containment, so it doesn't grow with its dots. It defaults to <code>1.25rem</code>.</li>
+              <li><strong><code>[snpc-s] &gt; *::scroll-marker</code></strong> Each dot. Dots are links: add <code>box-sizing: border-box</code> and <code>text-decoration: none</code> to match a button.</li>
+              <li><strong><code>[snpc-s] &gt; *::scroll-marker:target-current</code></strong> The dot of the current page.</li>
+            </ul>
+            <p>Only the first slide of each page gets a dot, so <code>&gt; *::scroll-marker</code> is enough to target
+              them all.</p>
+          </div>
         </div>
       </article>
 
       <article class="example" id="styling-both">
-        <div class="example__head">
-          <h3 class="example__title">Styling both</h3>
-          <p class="small muted">The same look written for each version</p>
-        </div>
-        <div class="example__body prose">
-          <pre><code class="language-css">/* 1. JS version */
-.styled-carousel::part(prev-button),
-.styled-carousel::part(next-button) {
-  padding: .5rem 1.25rem;
-  border: 0;
-  border-radius: 99rem;
-  background: #f0efe9;
-  color: #111110;
-  font-weight: 600;
-  cursor: pointer;
-}
-.styled-carousel::part(prev-button):disabled,
-.styled-carousel::part(next-button):disabled {
-  opacity: .3;
-  cursor: default;
-}
-.styled-carousel::part(nav) {
-  display: flex;
-  justify-content: center;
-  gap: .375rem;
-  margin-top: 1rem;
-}
-.styled-carousel::part(nav-button) {
-  width: 1.5rem;
-  height: .5rem;
-  padding: 0;
-  border: 0;
-  border-radius: 99rem;
-  background: #3d3d38;
-  font-size: 0;
-  cursor: pointer;
-}
-.styled-carousel::part(active) {
-  width: 2.5rem;
-  background: #f0efe9;
-}
-
-/* 2. Native version */
-.styled-carousel [snpc-s]::scroll-button(*) {
-  padding: .5rem 1.25rem;
-  border: 0;
-  border-radius: 99rem;
-  background: #f0efe9;
-  color: #111110;
-  font-weight: 600;
-  cursor: pointer;
-}
-.styled-carousel [snpc-s]::scroll-button(*):disabled {
-  opacity: .3;
-  cursor: default;
-}
-.styled-carousel [snpc-s]::scroll-marker-group {
-  display: flex;
-  justify-content: center;
-  gap: .375rem;
-  margin-top: 1rem;
-  height: .5rem; /* the group doesn't size itself */
-}
-.styled-carousel [snpc-s] &gt; *::scroll-marker {
-  box-sizing: border-box; /* markers are links */
-  width: 1.5rem;
-  height: .5rem;
-  border-radius: 99rem;
-  background: #3d3d38;
-  font-size: 0;
-  text-decoration: none;
-  cursor: pointer;
-}
-.styled-carousel [snpc-s] &gt; *::scroll-marker:target-current {
-  width: 2.5rem;
-  background: #f0efe9;
-}</code></pre>
-          <p><strong>Keep the two versions in separate rules.</strong> A browser drops a whole rule when it doesn't know
-            one of its selectors, so <code>.a::part(prev-button), .a [snpc-s]::scroll-button(*) { … }</code> would be
-            ignored by Safari and Firefox, the very browsers that use the <code>::part()</code> version.</p>
-          <p>With a preprocessor, a mixin per look avoids writing each declaration twice:</p>
-          <pre><code class="language-scss">@mixin carousel-button {
-  padding: .5rem 1.25rem;
-  border-radius: 99rem;
-  /* ... */
-}
-
-.styled-carousel {
-  // Separate rules: one unknown selector would drop the whole rule
-  &amp;::part(prev-button),
-  &amp;::part(next-button) {
-    @include carousel-button;
+        <div class="example__top">
+          <div class="example__head">
+            <h3 class="example__title">Styling both</h3>
+            <p class="small muted">The same look written for each version</p>
+          </div>
+          <div class="example__body prose">
+            <pre><code class="language-css">/* 1. JS version */
+  .styled-carousel::part(prev-button),
+  .styled-carousel::part(next-button) {
+    padding: .5rem 1.25rem;
+    border: 0;
+    border-radius: 99rem;
+    background: #f0efe9;
+    color: #111110;
+    font-weight: 600;
+    cursor: pointer;
   }
-
-  [snpc-s]::scroll-button(*) {
-    @include carousel-button;
+  .styled-carousel::part(prev-button):disabled,
+  .styled-carousel::part(next-button):disabled {
+    opacity: .3;
+    cursor: default;
   }
-}</code></pre>
-          <p>For complete control over the markup, slot your own buttons and pagination, as in the <a
-              href="#customization">customization example</a>. The carousel then uses the JS version in every browser
-            and only your styles apply.</p>
+  .styled-carousel::part(nav) {
+    display: flex;
+    justify-content: center;
+    gap: .375rem;
+    margin-top: 1rem;
+  }
+  .styled-carousel::part(nav-button) {
+    width: 1.5rem;
+    height: .5rem;
+    padding: 0;
+    border: 0;
+    border-radius: 99rem;
+    background: #3d3d38;
+    font-size: 0;
+    cursor: pointer;
+  }
+  .styled-carousel::part(active) {
+    width: 2.5rem;
+    background: #f0efe9;
+  }
+  
+  /* 2. Native version */
+  .styled-carousel [snpc-s]::scroll-button(*) {
+    padding: .5rem 1.25rem;
+    border: 0;
+    border-radius: 99rem;
+    background: #f0efe9;
+    color: #111110;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .styled-carousel [snpc-s]::scroll-button(*):disabled {
+    opacity: .3;
+    cursor: default;
+  }
+  .styled-carousel [snpc-s]::scroll-marker-group {
+    display: flex;
+    justify-content: center;
+    gap: .375rem;
+    margin-top: 1rem;
+    height: .5rem; /* the group doesn't size itself */
+  }
+  .styled-carousel [snpc-s] &gt; *::scroll-marker {
+    box-sizing: border-box; /* markers are links */
+    width: 1.5rem;
+    height: .5rem;
+    border-radius: 99rem;
+    background: #3d3d38;
+    font-size: 0;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .styled-carousel [snpc-s] &gt; *::scroll-marker:target-current {
+    width: 2.5rem;
+    background: #f0efe9;
+  }</code></pre>
+            <p><strong>Keep the two versions in separate rules.</strong> A browser drops a whole rule when it doesn't know
+              one of its selectors, so <code>.a::part(prev-button), .a [snpc-s]::scroll-button(*) { … }</code> would be
+              ignored by Safari and Firefox, the very browsers that use the <code>::part()</code> version.</p>
+            <p>With a preprocessor, a mixin per look avoids writing each declaration twice:</p>
+            <pre><code class="language-scss">@mixin carousel-button {
+    padding: .5rem 1.25rem;
+    border-radius: 99rem;
+    /* ... */
+  }
+  
+  .styled-carousel {
+    // Separate rules: one unknown selector would drop the whole rule
+    &amp;::part(prev-button),
+    &amp;::part(next-button) {
+      @include carousel-button;
+    }
+  
+    [snpc-s]::scroll-button(*) {
+      @include carousel-button;
+    }
+  }</code></pre>
+            <p>For complete control over the markup, slot your own buttons and pagination, as in the <a
+                href="#customization">customization example</a>. The carousel then uses the JS version in every browser
+              and only your styles apply.</p>
+          </div>
         </div>
         <snap-carousel class="styled-carousel" controls nav>
           <ul>
@@ -1334,109 +1358,121 @@
       </div>
 
       <article class="example">
-        <div class="example__head">
-          <h3 class="example__title">1. Basic Usage (features loaded on demand)</h3>
-        </div>
-        <div class="example__body prose">
-          <pre><code class="language-html">&lt;!-- Registers &lt;snap-carousel&gt;, controls and nav are fetched when used --&gt;
-&lt;script type="module" src="https://unpkg.com/snap-carousel.js@2"&gt;&lt;/script&gt;
-&lt;snap-carousel displayed="3" gap="20" controls nav&gt;
-  &lt;div slot="scroller"&gt;
-    &lt;div&gt;Slide 1&lt;/div&gt;
-    &lt;div&gt;Slide 2&lt;/div&gt;
-    &lt;div&gt;Slide 3&lt;/div&gt;
-  &lt;/div&gt;
-&lt;/snap-carousel&gt;</code></pre>
-        </div>
-      </article>
-
-      <article class="example">
-        <div class="example__head">
-          <h3 class="example__title">2. ES Modules Usage</h3>
-        </div>
-        <div class="example__body prose">
-          <pre><code class="language-javascript">// Registers &lt;snap-carousel&gt;, features are loaded on demand
-import 'snap-carousel.js';
-
-// The class is exported too, e.g. for instanceof checks
-import { SnapCarousel } from 'snap-carousel.js';</code></pre>
+        <div class="example__top">
+          <div class="example__head">
+            <h3 class="example__title">1. Basic Usage (features loaded on demand)</h3>
+          </div>
+          <div class="example__body prose">
+            <pre><code class="language-html">&lt;!-- Registers &lt;snap-carousel&gt;, controls and nav are fetched when used --&gt;
+  &lt;script type="module" src="https://unpkg.com/snap-carousel.js@2"&gt;&lt;/script&gt;
+  &lt;snap-carousel displayed="3" gap="20" controls nav&gt;
+    &lt;div slot="scroller"&gt;
+      &lt;div&gt;Slide 1&lt;/div&gt;
+      &lt;div&gt;Slide 2&lt;/div&gt;
+      &lt;div&gt;Slide 3&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/snap-carousel&gt;</code></pre>
+          </div>
         </div>
       </article>
 
       <article class="example">
-        <div class="example__head">
-          <h3 class="example__title">3. Custom Build with Selected Features</h3>
-        </div>
-        <div class="example__body prose">
-          <pre><code class="language-javascript">// The base entry has no side effects and registers nothing
-import { createCarousel } from 'snap-carousel.js/base';
-import { NavFeature } from 'snap-carousel.js/features/nav';
-import { PagerFeature } from 'snap-carousel.js/features/pager';
-
-// Create custom carousel with only navigation and pager
-const CustomCarousel = createCarousel(NavFeature, PagerFeature);
-customElements.define('custom-carousel', CustomCarousel);
-
-// Use in HTML
-&lt;custom-carousel displayed="3" nav pager&gt;
-  &lt;div slot="scroller"&gt;...&lt;/div&gt;
-&lt;/custom-carousel&gt;</code></pre>
+        <div class="example__top">
+          <div class="example__head">
+            <h3 class="example__title">2. ES Modules Usage</h3>
+          </div>
+          <div class="example__body prose">
+            <pre><code class="language-javascript">// Registers &lt;snap-carousel&gt;, features are loaded on demand
+  import 'snap-carousel.js';
+  
+  // The class is exported too, e.g. for instanceof checks
+  import { SnapCarousel } from 'snap-carousel.js';</code></pre>
+          </div>
         </div>
       </article>
 
       <article class="example">
-        <div class="example__head">
-          <h3 class="example__title">4. Individual Features</h3>
-        </div>
-        <div class="example__body prose">
-          <pre><code class="language-javascript">// Import specific features
-import { createCarousel } from 'snap-carousel.js/base';
-import { ControlsFeature } from 'snap-carousel.js/features/controls';
-import { NavFeature } from 'snap-carousel.js/features/nav';
-import { PagerFeature } from 'snap-carousel.js/features/pager';
-
-// Create carousel with only the features you need
-const MinimalCarousel = createCarousel(ControlsFeature);
-const FullCarousel = createCarousel(ControlsFeature, NavFeature, PagerFeature);
-
-// Register custom elements
-customElements.define('minimal-carousel', MinimalCarousel);
-customElements.define('full-carousel', FullCarousel);</code></pre>
-        </div>
-      </article>
-
-      <article class="example">
-        <div class="example__head">
-          <h3 class="example__title">5. With Module Bundlers</h3>
-        </div>
-        <div class="example__body prose">
-          <pre><code class="language-javascript">// main.js: features imported this way are bundled with your code
-import { createCarousel } from 'snap-carousel.js/base';
-import { ControlsFeature } from 'snap-carousel.js/features/controls';
-
-const MyCarousel = createCarousel(ControlsFeature);
-customElements.define('my-carousel', MyCarousel);
-
-// Or keep on-demand loading: bundlers split the features into chunks
-import 'snap-carousel.js';</code></pre>
+        <div class="example__top">
+          <div class="example__head">
+            <h3 class="example__title">3. Custom Build with Selected Features</h3>
+          </div>
+          <div class="example__body prose">
+            <pre><code class="language-javascript">// The base entry has no side effects and registers nothing
+  import { createCarousel } from 'snap-carousel.js/base';
+  import { NavFeature } from 'snap-carousel.js/features/nav';
+  import { PagerFeature } from 'snap-carousel.js/features/pager';
+  
+  // Create custom carousel with only navigation and pager
+  const CustomCarousel = createCarousel(NavFeature, PagerFeature);
+  customElements.define('custom-carousel', CustomCarousel);
+  
+  // Use in HTML
+  &lt;custom-carousel displayed="3" nav pager&gt;
+    &lt;div slot="scroller"&gt;...&lt;/div&gt;
+  &lt;/custom-carousel&gt;</code></pre>
+          </div>
         </div>
       </article>
 
       <article class="example">
-        <div class="example__head">
-          <h3 class="example__title">6. Available Imports</h3>
+        <div class="example__top">
+          <div class="example__head">
+            <h3 class="example__title">4. Individual Features</h3>
+          </div>
+          <div class="example__body prose">
+            <pre><code class="language-javascript">// Import specific features
+  import { createCarousel } from 'snap-carousel.js/base';
+  import { ControlsFeature } from 'snap-carousel.js/features/controls';
+  import { NavFeature } from 'snap-carousel.js/features/nav';
+  import { PagerFeature } from 'snap-carousel.js/features/pager';
+  
+  // Create carousel with only the features you need
+  const MinimalCarousel = createCarousel(ControlsFeature);
+  const FullCarousel = createCarousel(ControlsFeature, NavFeature, PagerFeature);
+  
+  // Register custom elements
+  customElements.define('minimal-carousel', MinimalCarousel);
+  customElements.define('full-carousel', FullCarousel);</code></pre>
+          </div>
         </div>
-        <div class="example__body prose">
-          <pre><code class="language-javascript">// Main entry, registers &lt;snap-carousel&gt;
-import { SnapCarousel, BaseCarousel, createCarousel } from 'snap-carousel.js';
+      </article>
 
-// Base entry, no side effects
-import { BaseCarousel, createCarousel } from 'snap-carousel.js/base';
+      <article class="example">
+        <div class="example__top">
+          <div class="example__head">
+            <h3 class="example__title">5. With Module Bundlers</h3>
+          </div>
+          <div class="example__body prose">
+            <pre><code class="language-javascript">// main.js: features imported this way are bundled with your code
+  import { createCarousel } from 'snap-carousel.js/base';
+  import { ControlsFeature } from 'snap-carousel.js/features/controls';
+  
+  const MyCarousel = createCarousel(ControlsFeature);
+  customElements.define('my-carousel', MyCarousel);
+  
+  // Or keep on-demand loading: bundlers split the features into chunks
+  import 'snap-carousel.js';</code></pre>
+          </div>
+        </div>
+      </article>
 
-// Features: a mixin for createCarousel() and a plugin for carousel.use()
-import { ControlsFeature, controls } from 'snap-carousel.js/features/controls';
-import { NavFeature, nav } from 'snap-carousel.js/features/nav';
-import { PagerFeature, pager } from 'snap-carousel.js/features/pager';</code></pre>
+      <article class="example">
+        <div class="example__top">
+          <div class="example__head">
+            <h3 class="example__title">6. Available Imports</h3>
+          </div>
+          <div class="example__body prose">
+            <pre><code class="language-javascript">// Main entry, registers &lt;snap-carousel&gt;
+  import { SnapCarousel, BaseCarousel, createCarousel } from 'snap-carousel.js';
+  
+  // Base entry, no side effects
+  import { BaseCarousel, createCarousel } from 'snap-carousel.js/base';
+  
+  // Features: a mixin for createCarousel() and a plugin for carousel.use()
+  import { ControlsFeature, controls } from 'snap-carousel.js/features/controls';
+  import { NavFeature, nav } from 'snap-carousel.js/features/nav';
+  import { PagerFeature, pager } from 'snap-carousel.js/features/pager';</code></pre>
+          </div>
         </div>
       </article>
 
@@ -1603,6 +1639,8 @@ import { PagerFeature, pager } from 'snap-carousel.js/features/pager';</code></p
   <!-- Load the library, features are fetched when a carousel uses them -->
 
   <!-- Tell which version of the buttons this browser uses (Styling section) -->
+
+  <!-- Long code samples open folded: past 28rem, a button shows the rest -->
 
   <!-- Line drawings of the design system (hero waves, section rules) -->
   <script type="module" src="https://corentingautier.dev/design-system/lines.js"></script>
