@@ -38,44 +38,6 @@ button {
   }
 }
 
-// Ko-fi support block
-.support {
-  position: relative;
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: 1rem 1.25rem;
-  align-self: start;
-  margin-top: 2rem;
-  padding: 1.5rem;
-  border: 1px solid var(--line-strong);
-  background: var(--band);
-
-  svg {
-    width: 2.5rem;
-    height: 2.5rem;
-    color: var(--accent);
-  }
-
-  p {
-    color: var(--muted);
-    font-size: var(--t-small);
-  }
-
-  strong {
-    color: var(--fg);
-  }
-
-  .button {
-    grid-column: 2;
-    justify-self: start;
-
-    &::after {
-      content: " →";
-      content: " →" / "";
-    }
-  }
-}
-
 // Sections: a mono number over each title
 
 main {
@@ -185,10 +147,6 @@ main {
 @media (min-width: 62rem) {
   .hero__text {
     grid-column: 1 / 7;
-  }
-
-  .support {
-    grid-column: 7 / -1;
   }
 
   .example__head {
