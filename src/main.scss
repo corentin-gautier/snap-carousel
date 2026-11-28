@@ -1,287 +1,266 @@
-// Variables
-:root {
-  --primary: #c8f031;
-  --primary-dark: #111210;
-  --on-primary: #111210;
-  --secondary: #c8f031;
-  --accent-text: #3f6212;
-  --text: #111210;
-  --text-light: #55584f;
-  --bg: #f4f3ee;
-  --bg-alt: #fbfaf6;
-  --border: #c9c9be;
-  --marker: linear-gradient(transparent 60%, var(--primary) 60% 92%, transparent 92%);
-  --marker-ink: currentColor;
-  --shadow: none;
-  --glow: none;
-  --radius-sm: 0;
-  --radius-md: 0;
-  --radius-lg: 0;
-  --radius-xl: 0;
-  --rule: 1.5px;
-  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
-
-  // Dark mode
-  @media (prefers-color-scheme: dark) {
-    --primary-dark: #eeefe6;
-    --accent-text: #c8f031;
-    --text: #eeefe6;
-    --text-light: #a4a798;
-    --bg: #0e0f0c;
-    --bg-alt: #171914;
-    --border: #33352d;
-    --marker: none;
-    --marker-ink: var(--primary);
-  }
-}
-
-// Base styles
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: var(--sans);
-  display: flex;
-  flex-direction: column;
-  gap: 4rem;
-  margin: 0;
-  padding: 2rem;
-  min-height: 100vh;
-  background: var(--bg);
-  color: var(--text);
-  line-height: 1.6;
-}
+// Demo page styles, on top of the shared design system
+// (https://corentingautier.dev/design-system/ds.css): tokens, base, grid, header,
+// type, chips, rows, lists, prose and footer come from there. Only this site's
+// pieces live here: hero, examples, code colours and the carousel demos.
 
 button {
   cursor: pointer;
 }
 
-svg {
-  display: inline-block;
-  vertical-align: middle;
-}
+// Hero
 
-.container {
-  max-width: 1000px;
-  margin: 0 auto;
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  gap: 4rem;
-}
-
-// Header styles
-header {
-  max-width: 1000px;
-  width: 100%;
-  margin: 0 auto;
-  padding: clamp(2rem, 7vw, 5rem) 0 1rem;
+.hero {
   position: relative;
-
-  svg {
-    width: 7rem;
-    height: auto;
-    margin-bottom: 2rem;
-  }
-
-  h1 {
-    font-size: clamp(2.75rem, 9vw, 6rem);
-    margin: 0;
-    font-weight: 700;
-    line-height: 0.96;
-    letter-spacing: -0.04em;
-
-    em {
-      background: var(--marker);
-      color: var(--marker-ink);
-      font-style: normal;
-      font-weight: 300;
-    }
-  }
-
-  p {
-    max-width: 38rem;
-    font-size: 1.2rem;
-    line-height: 1.5;
-    color: var(--text-light);
-    margin: 1.75rem 0 0;
-  }
-
-  .header-links {
-    font-family: var(--mono);
-    font-size: 0.85rem;
-    color: var(--text);
-  }
+  padding-top: clamp(3rem, calc(6.7 * var(--vw)), 6rem);
 }
 
-a {
-  color: inherit;
-  text-underline-offset: 0.2em;
-  text-decoration-thickness: 1px;
+// Stacked waves behind the title
+.hero__waves {
+  position: absolute;
+  top: 2.5rem;
+  right: 0;
+  width: min(54%, 45rem);
+  height: auto;
+  aspect-ratio: 720 / 500;
+}
 
-  &:hover {
-    background: var(--primary);
-    color: var(--on-primary);
+.hero__kicker,
+.hero__title {
+  position: relative;
+}
+
+.hero__kicker {
+  margin-bottom: 1.25rem;
+}
+
+.hero__facts {
+  margin-top: clamp(2.5rem, calc(5 * var(--vw)), 4.5rem);
+}
+
+.hero__text {
+  position: relative;
+  margin-top: 2rem;
+  font-size: 1.2rem;
+  line-height: 1.5;
+
+  .links {
+    margin-top: 1.25rem;
   }
 }
 
 // Ko-fi support block
 .support {
+  position: relative;
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  gap: 1rem 1.5rem;
-  align-items: center;
-  max-width: 1000px;
-  margin-top: 2.5rem;
-  padding: 1.25rem 1.5rem;
-  background: var(--primary);
-  color: var(--on-primary);
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1rem 1.25rem;
+  align-self: start;
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border: 1px solid var(--line-strong);
+  background: var(--band);
 
   svg {
     width: 2.5rem;
-    margin: 0;
+    height: 2.5rem;
+    color: var(--accent);
   }
 
   p {
-    max-width: 60ch;
-    margin: 0;
-    font-size: 1rem;
-    color: inherit;
+    color: var(--muted);
+    font-size: var(--t-small);
+  }
+
+  strong {
+    color: var(--fg);
   }
 
   .button {
-    display: inline-block;
-    padding: 0.8rem 1.4rem;
-    border: var(--rule) solid var(--on-primary);
-    background: var(--on-primary);
-    color: var(--primary);
-    font-weight: 600;
-    line-height: 1.2;
-    text-decoration: none;
-    white-space: nowrap;
+    grid-column: 2;
+    justify-self: start;
 
     &::after {
       content: " →";
       content: " →" / "";
-      font-family: var(--mono);
-    }
-
-    &:hover {
-      background: none;
-      color: var(--on-primary);
-    }
-
-    &:focus-visible {
-      outline: 2px solid var(--on-primary);
-      outline-offset: 3px;
-    }
-  }
-
-  @media screen and (max-width: 720px) {
-    grid-template-columns: auto minmax(0, 1fr);
-
-    .button {
-      grid-column: 1 / -1;
-      justify-self: start;
     }
   }
 }
 
-// List styles
-ul {
-  padding: 0;
-  margin: 0;
-  list-style: none;
+// Sections: a mono number over each title
+
+main {
+  counter-reset: section;
 }
 
-// Example styles
-example {
-  display: flex;
-  flex-direction: column;
-  gap: 2.5rem;
-  width: 100%;
-  background: var(--bg-alt);
-  padding: 2.5rem;
-  border: var(--rule) solid var(--text);
+.sec-head .section-title::before {
+  content: counter(section, decimal-leading-zero);
+  content: counter(section, decimal-leading-zero) / "";
+  counter-increment: section;
+  display: block;
+  margin-bottom: 1rem;
+  color: var(--accent);
+  font: var(--t-tag)/1 var(--mono);
+  letter-spacing: 0.08em;
+}
 
-  > div {
-    width: 100%;
+.sec-head .links {
+  margin-top: 0.75rem;
+}
+
+// Examples: title left, code and notes on the column 7 axis, the demo full width
+
+.example {
+  display: grid;
+  grid-template-columns: subgrid;
+  row-gap: 1.5rem;
+  padding-block: clamp(2rem, calc(3.5 * var(--vw)), 3rem);
+  border-top: 1px solid var(--line);
+
+  > * {
+    grid-column: 1 / -1;
+    min-width: 0;
   }
 
-  h2 {
-    margin: 0 0 0.5rem 0;
-    color: var(--text);
-    font-size: 1.5rem;
-    font-weight: 700;
-    line-height: 1.15;
-    letter-spacing: -0.03em;
-  }
-
-  h3 {
-    margin: 0;
-  }
-
-  small {
-    display: block;
-    margin-bottom: 1rem;
-    color: var(--text-light);
-    font-size: 0.875rem;
+  > snap-carousel {
+    margin-top: 1rem;
   }
 }
 
-// Code styles
-pre {
-  overflow-x: auto;
-  margin: 0;
+// No title of its own: it continues the section's intro, on the same axis
+.example--plain {
+  padding-top: 0;
+  border-top: 0;
 }
 
-// Same dark screen as the rest of the site, over the highlight.js theme
-pre code.hljs {
-  background: #111210;
+.example__title {
+  font-size: var(--t-card);
+  font-weight: 650;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+
+  code {
+    white-space: nowrap;
+  }
+
+  + p {
+    margin-top: 0.5rem;
+  }
 }
 
-code {
-  font-family: var(--mono);
-  font-size: 0.9rem;
+.example__body {
+  max-width: none;
+
+  .list {
+    padding-left: 0;
+    list-style: none;
+  }
+}
+
+// Options reference: smaller mono titles than a regular row
+.options {
+  > li {
+    padding-block: 1.25rem;
+  }
+
+  .row__title {
+    font: 500 var(--t-card)/1.2 var(--mono);
+    letter-spacing: -0.02em;
+  }
+
+  .row__body .chips {
+    margin-bottom: 0.5rem;
+  }
+
+  .row__body .tag {
+    margin-top: 0.5rem;
+
+    code {
+      color: var(--fg);
+    }
+  }
+}
+
+@media (max-width: 61.99rem) {
+  .hero__waves {
+    top: 5rem;
+    width: 90%;
+    opacity: 0.7;
+  }
+}
+
+@media (min-width: 62rem) {
+  .hero__text {
+    grid-column: 1 / 7;
+  }
+
+  .support {
+    grid-column: 7 / -1;
+  }
+
+  .example__head {
+    grid-column: 1 / 6;
+    position: sticky;
+    top: 6rem;
+    align-self: start;
+  }
+
+  .example__body {
+    grid-column: 7 / -1;
+  }
+}
+
+// Code colours for highlight.js, from the system's palette
+
+.hljs-comment,
+.hljs-meta {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.hljs-keyword,
+.hljs-name,
+.hljs-title,
+.hljs-built_in,
+.hljs-selector-tag,
+.hljs-selector-class,
+.hljs-selector-pseudo {
+  color: var(--accent);
+}
+
+.hljs-string,
+.hljs-number,
+.hljs-literal {
+  color: color-mix(in oklab, var(--accent) 45%, var(--fg));
 }
 
 // Carousel buttons and dots. Each look is applied to both the JS version
 // (::part) and the native version drawn by Chrome and Edge (::scroll-button,
 // ::scroll-marker), see "Native buttons and dots" in the README.
 @mixin carousel-button {
-  background: var(--bg);
-  color: var(--text);
-  border: var(--rule) solid var(--text);
-  padding: 0.5rem 0.75rem;
-  border-radius: var(--radius-md);
-  font-family: var(--mono);
-  font-weight: 500;
-  font-size: 0.8rem;
-  cursor: pointer;
+  position: relative;
+  z-index: 0;
   display: flex;
   align-items: center;
   justify-content: center;
   min-width: 2.5rem;
   height: 2.5rem;
-  position: relative;
-  z-index: 0;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--line-strong);
+  background: var(--bg);
+  color: var(--fg);
+  font: 500 0.8rem var(--mono);
+  cursor: pointer;
 }
 
 @mixin carousel-button-hover {
-  background: var(--primary);
-  color: var(--on-primary);
-  border-color: var(--text);
-  box-shadow: var(--glow);
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
 }
 
 @mixin carousel-button-disabled {
-  opacity: 0.5;
+  opacity: 0.4;
   cursor: not-allowed;
 }
 
@@ -294,18 +273,16 @@ code {
 }
 
 @mixin carousel-dot-active {
-  background: var(--text);
-  color: var(--bg);
-  border-color: var(--text);
-  font-weight: 600;
-  box-shadow: var(--glow);
   z-index: 1;
+  border-color: var(--fg);
+  background: var(--fg);
+  color: var(--bg);
+  font-weight: 600;
 }
 
-// Carousel styles
 snap-carousel {
-  width: 100%;
   position: relative;
+  width: 100%;
 
   &::part(button) {
     @include carousel-button;
@@ -319,6 +296,11 @@ snap-carousel {
     }
   }
 
+  &::part(buttons) {
+    margin-top: 1rem;
+    gap: 0.5rem;
+  }
+
   &::part(nav) {
     @include carousel-nav;
   }
@@ -327,10 +309,22 @@ snap-carousel {
     @include carousel-dot-active;
   }
 
+  &::part(pager) {
+    margin-top: 1rem;
+    color: var(--muted);
+    font: var(--t-small) var(--mono);
+    text-align: center;
+  }
+
+  &::part(current) {
+    color: var(--fg);
+    font-weight: 600;
+  }
+
   // Native versions of the rules above
   [snpc-s]::scroll-button(*) {
     @include carousel-button;
-    // Same spacing as ::part(buttons) below
+    // Same spacing as ::part(buttons)
     margin-top: 1rem;
   }
 
@@ -362,79 +356,6 @@ snap-carousel {
   [snpc-s] > *::scroll-marker:target-current {
     @include carousel-dot-active;
   }
-
-  &::part(buttons) {
-    display: flex;
-    justify-content: space-between;
-    margin-top: 1rem;
-    gap: 0.5rem;
-
-    &::part(button) {
-      background: var(--bg);
-      color: var(--text);
-      border: 1px solid var(--border);
-      padding: 0.75rem;
-      border-radius: 50%;
-      font-weight: 500;
-      font-size: 1.25rem;
-      cursor: pointer;
-      transition: all 0.2s;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 3rem;
-      height: 3rem;
-      box-shadow: var(--shadow);
-      position: relative;
-
-      &:hover {
-        background: var(--primary);
-        color: var(--on-primary);
-        border-color: var(--text);
-        transform: translateY(-1px);
-        box-shadow: var(--glow);
-      }
-
-      &:disabled {
-        opacity: 0.5;
-        cursor: not-allowed;
-        transform: none;
-      }
-
-      &::before {
-        content: '';
-        position: absolute;
-        width: 1.5rem;
-        height: 1.5rem;
-        border-right: 2px solid currentColor;
-        border-bottom: 2px solid currentColor;
-        transform: rotate(45deg);
-      }
-
-      &:first-child::before {
-        transform: rotate(135deg);
-      }
-    }
-  }
-
-
-  &::part(pager) {
-
-    text-align: center;
-    gap: 0.5rem;
-    margin-top: 1rem;
-    font-size: 0.875rem;
-    color: var(--text-light);
-  }
-
-  &::part(current) {
-    color: var(--text);
-    font-weight: 600;
-  }
-
-  &::part(page-sep) {
-    opacity: 0.7;
-  }
 }
 
 // Styling section example: one look, written for the JS (::part) and the
@@ -443,42 +364,38 @@ snap-carousel {
 @mixin styled-button {
   height: auto;
   min-width: 0;
-  padding: .5rem 1.25rem;
+  padding: 0.5rem 1.25rem;
   border: 0;
   border-radius: 99rem;
-  background: var(--text);
+  background: var(--fg);
   color: var(--bg);
   font-weight: 600;
-  box-shadow: none;
 }
 
 @mixin styled-button-hover {
-  background: var(--primary);
-  color: var(--on-primary);
-  box-shadow: none;
+  background: var(--accent);
+  color: var(--on-accent);
 }
 
 @mixin styled-button-disabled {
-  opacity: .3;
+  opacity: 0.3;
   cursor: default;
 }
 
 @mixin styled-dot {
   width: 1.5rem;
   min-width: 0;
-  height: .5rem;
+  height: 0.5rem;
   padding: 0;
   border: 0;
   border-radius: 99rem;
-  background: var(--border);
+  background: var(--line-strong);
   font-size: 0;
-  box-shadow: none;
-  transform: none;
 }
 
 @mixin styled-dot-active {
   width: 2.5rem;
-  background: var(--text);
+  background: var(--fg);
 }
 
 snap-carousel.styled-carousel {
@@ -497,7 +414,7 @@ snap-carousel.styled-carousel {
   }
 
   &::part(nav) {
-    gap: .375rem;
+    gap: 0.375rem;
   }
 
   &::part(nav-button) {
@@ -526,8 +443,8 @@ snap-carousel.styled-carousel {
   }
 
   [snpc-s]::scroll-marker-group {
-    gap: .375rem;
-    height: .5rem;
+    gap: 0.375rem;
+    height: 0.5rem;
   }
 
   [snpc-s] > *::scroll-marker {
@@ -543,101 +460,85 @@ snap-carousel.styled-carousel {
   }
 }
 
-// Slide styles
+// Demo slides and cards
+
 snap-carousel li[data-slide] {
-  aspect-ratio: 2/1;
   display: flex !important;
   place-content: center;
   place-items: center;
-  background: var(--bg);
-  color: var(--accent-text);
-  border-radius: var(--radius-md);
-  border: 1px solid var(--border);
+  aspect-ratio: 2 / 1;
+  border: 1px solid var(--line);
+  background: var(--band);
+  color: var(--accent);
 
   &::before {
     content: attr(data-slide);
-    font-size: 2rem;
-    font-weight: bold;
+    font-size: var(--t-title);
+    font-weight: 650;
   }
 }
 
-// Product card styles
-.product-card {
+// Shared by the demo cards' buttons
+@mixin demo-button {
+  border: 1px solid var(--line-strong);
   background: var(--bg);
-  border-radius: var(--radius-lg);
+  color: var(--fg);
+  font: 500 var(--t-small) var(--sans);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+
+  &:hover {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--on-accent);
+  }
+}
+
+.product-card {
   padding: 1.25rem;
-  box-shadow: var(--shadow);
+  border: 1px solid var(--line);
+  background: var(--band);
   text-align: center;
-  border: 1px solid var(--border);
-  transition: all 0.3s;
+  transition: transform 0.3s;
 
   &:hover {
     transform: translateY(-2px);
-    box-shadow: var(--glow);
   }
 
   img {
     width: 100%;
     height: 200px;
-    object-fit: cover;
-    border-radius: var(--radius-sm);
     margin-bottom: 1rem;
+    object-fit: cover;
   }
 
   h3 {
     margin: 0.5rem 0;
-    font-size: 1rem;
-    color: var(--text);
+    font-size: var(--t-body);
     font-weight: 500;
   }
 
   .price {
-    color: var(--accent-text);
-    font-weight: 600;
-    font-size: 1.1rem;
     margin: 0.5rem 0;
+    color: var(--accent);
+    font-weight: 600;
   }
 
   button {
-    background: var(--bg);
-    color: var(--text);
-    border: 1px solid var(--border);
-    padding: 0.5rem 1rem;
-    border-radius: var(--radius-md);
-    font-weight: 500;
-    font-size: 0.875rem;
-    cursor: pointer;
-    transition: all 0.2s;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
+    @include demo-button;
     margin-top: 0.5rem;
-
-    &:hover {
-      background: var(--primary);
-      color: var(--on-primary);
-      border-color: var(--text);
-      transform: translateY(-1px);
-      box-shadow: var(--glow);
-    }
+    padding: 0.5rem 1rem;
   }
 }
 
-// Testimonial card styles
 .testimonial-card {
-  background: var(--bg);
   padding: 2rem;
-  border-radius: var(--radius-lg);
-  text-align: left;
-  border: 1px solid var(--border);
-  box-shadow: var(--shadow);
+  border: 1px solid var(--line);
+  background: var(--band);
 
   .quote {
-    font-style: italic;
-    font-size: 1.1rem;
     margin-bottom: 1.5rem;
-    color: var(--text);
-    line-height: 1.6;
+    font: italic 400 var(--t-card)/1.3 var(--serif);
   }
 
   .author {
@@ -649,81 +550,45 @@ snap-carousel li[data-slide] {
       width: 48px;
       height: 48px;
       border-radius: 50%;
-      border: 2px solid var(--border);
     }
 
     strong {
-      color: var(--text);
+      display: block;
       font-weight: 500;
     }
 
     span {
-      color: var(--text-light);
-      font-size: 0.875rem;
+      color: var(--muted);
+      font-size: var(--t-small);
     }
-  }
-}
-
-// Gallery styles
-.gallery {
-  [slot="scroller"] {
-    border-radius: var(--radius-lg);
   }
 }
 
 .gallery-item {
   position: relative;
   overflow: hidden;
-  box-shadow: var(--shadow);
 
   img {
     width: 100%;
     height: 400px;
     object-fit: cover;
-    display: block;
   }
 
   .caption {
     position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    background: linear-gradient(transparent, rgba(0,0,0,0.7));
-    color: white;
+    inset: auto 0 0;
     padding: 1.5rem;
+    background: linear-gradient(transparent, rgb(0 0 0 / 0.7));
+    color: #fff;
+    font-size: var(--t-small);
     text-align: center;
-    font-size: 0.875rem;
   }
 }
 
-// Media queries
-@media screen and (max-width: 1024px) {
-  body {
-    padding: 1rem;
-    gap: 3rem;
-  }
-
-  .container {
-    gap: 3rem;
-  }
-
-  example {
-    padding: 2rem;
-    gap: 2rem;
-  }
-
-  h1 {
-    font-size: 2rem;
-  }
-}
-
-// Real Estate Listings
 .property-card {
-  background: var(--bg);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow);
   overflow: hidden;
-  border: 1px solid var(--border);
+  border: 1px solid var(--line);
+  background: var(--band);
 
   .image-gallery {
     position: relative;
@@ -740,49 +605,35 @@ snap-carousel li[data-slide] {
       top: 1rem;
       left: 1rem;
       padding: 0.5rem 1rem;
-      border-radius: var(--radius-sm);
-      font-size: 0.875rem;
+      color: var(--on-accent);
+      font-size: var(--t-small);
       font-weight: 500;
 
       &.new {
-        background: var(--primary);
-        color: #333;
+        background: var(--accent);
       }
 
       &.featured {
         background: #ffd700;
-        color: #333;
       }
 
       &.reduced {
-        background: #ff4444;
-        color: #333;
+        background: #ff6b5e;
       }
     }
 
     .favorite {
+      @include demo-button;
       position: absolute;
       top: 1rem;
       right: 1rem;
-      width: 2.5rem;
-      height: 2.5rem;
-      border-radius: 50%;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      font-size: 1.25rem;
-      cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: center;
-      transition: all 0.2s;
-      color: var(--text);
-
-      &:hover {
-        background: var(--primary);
-        color: var(--on-primary);
-        transform: scale(1.1);
-        box-shadow: var(--glow);
-      }
+      width: 2.5rem;
+      height: 2.5rem;
+      border-radius: 50%;
+      font-size: 1.25rem;
     }
   }
 
@@ -790,118 +641,92 @@ snap-carousel li[data-slide] {
     padding: 1.5rem;
 
     h3 {
-      margin: 0 0 0.5rem;
+      margin-bottom: 0.5rem;
       font-size: 1.25rem;
-      color: var(--text);
     }
 
     .price {
+      margin-bottom: 1rem;
+      color: var(--accent);
       font-size: 1.5rem;
       font-weight: 600;
-      color: var(--accent-text);
-      margin: 0 0 1rem;
     }
 
     .specs {
       display: flex;
-      gap: 1rem;
+      flex-wrap: wrap;
+      gap: 0 1rem;
       margin-bottom: 1rem;
+    }
 
-      span {
-        display: flex;
-        align-items: center;
-        gap: 0.5rem;
-        font-size: 0.875rem;
-        color: var(--text-light);
-      }
+    .specs,
+    .location {
+      color: var(--muted);
+      font-size: var(--t-small);
     }
 
     .location {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.875rem;
-      color: var(--text-light);
       margin-bottom: 1.5rem;
     }
 
     .contact {
+      @include demo-button;
       width: 100%;
       padding: 0.75rem;
-      background: var(--text);
-      color: var(--bg);
-      border: none;
-      border-radius: var(--radius-sm);
-      font-weight: 500;
-      cursor: pointer;
-      transition: all 0.2s;
-
-      &:hover {
-        transform: translateY(-2px);
-        box-shadow: var(--glow);
-        background: var(--primary);
-        color: var(--on-primary);
-      }
     }
   }
 }
 
-// Product Comparison
 .product-comparison {
-  background: var(--bg);
-  border: 1px solid var(--border);
-  height: 100%;
   display: flex;
   flex-direction: column;
+  height: 100%;
+  border: 1px solid var(--line);
+  background: var(--bg);
 
   &.featured {
-    border-color: var(--text);
-    box-shadow: var(--glow);
     position: relative;
+    border-color: var(--accent);
 
     .badge {
       position: absolute;
       top: -12px;
       left: 50%;
       transform: translateX(-50%);
-      background: var(--primary);
-      color: var(--on-primary);
       padding: 0.25rem 1rem;
-      border-radius: var(--radius-sm);
-      font-size: 0.875rem;
+      background: var(--accent);
+      color: var(--on-accent);
+      font-size: var(--t-small);
       font-weight: 500;
     }
   }
 
   .header {
     padding: 2rem;
+    border-bottom: 1px solid var(--line);
+    background: var(--band);
     text-align: center;
-    border-bottom: 1px solid var(--border);
-    background: var(--bg-alt);
 
     img {
       width: 64px;
       height: 64px;
-      border-radius: var(--radius-lg);
-      margin-bottom: 1rem;
+      margin: 0 auto 1rem;
     }
 
     h3 {
-      margin: 0 0 0.5rem;
+      margin-bottom: 0.5rem;
       font-size: 1.25rem;
-      color: var(--text);
     }
 
     .price {
+      color: var(--accent);
       font-size: 2rem;
       font-weight: 600;
-      color: var(--accent-text);
-      margin: 0;
 
       span {
+        color: var(--muted);
         font-size: 1rem;
-        color: var(--text-light);
-        font-weight: normal;
+        font-weight: 400;
       }
     }
   }
@@ -909,71 +734,44 @@ snap-carousel li[data-slide] {
   .features {
     flex: 1;
     padding: 1.5rem;
+  }
 
-    .feature {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 0.75rem 0;
-      border-bottom: 1px solid var(--border);
+  .feature {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--line);
 
-      &:last-child {
-        border-bottom: none;
-      }
-
-      .label {
-        color: var(--text-light);
-      }
-
-      .value {
-        font-weight: 500;
-        color: var(--text);
-
-        &:matches(✓) {
-          color: #00c853;
-        }
-
-        &:matches(✗) {
-          color: #ff4444;
-        }
-      }
+    &:last-child {
+      border-bottom: none;
     }
+  }
+
+  .label {
+    color: var(--muted);
+  }
+
+  .value {
+    font-weight: 500;
   }
 
   button {
+    @include demo-button;
     margin: 0 1.5rem 1.5rem;
     padding: 0.75rem;
-    background: var(--text);
-    color: var(--bg);
-    border: none;
-    border-radius: var(--radius-sm);
-    font-weight: 500;
-    cursor: pointer;
-    transition: all 0.2s;
-
-    &:hover {
-      transform: translateY(-2px);
-      box-shadow: var(--glow);
-      background: var(--primary);
-      color: var(--on-primary);
-    }
   }
 }
 
-// Film Carousel
 .film-card {
   position: relative;
-  background: var(--bg);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  transition: all 0.3s ease;
   height: 450px;
-  border: 1px solid var(--border);
-  box-shadow: var(--shadow);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--band);
 
   &:hover {
     z-index: 2;
-    box-shadow: var(--glow);
 
     .details {
       opacity: 1;
@@ -996,342 +794,176 @@ snap-carousel li[data-slide] {
       height: 100%;
       object-fit: cover;
     }
+  }
 
-    .rating {
-      position: absolute;
-      top: 1rem;
-      left: 1rem;
-      display: flex;
-      gap: 0.5rem;
-      z-index: 1;
-      transition: opacity 0.3s ease;
+  .rating {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    z-index: 1;
+    display: flex;
+    gap: 0.5rem;
 
-      span {
-        padding: 0.25rem 0.5rem;
-        border-radius: var(--radius-sm);
-        font-size: 0.75rem;
-        font-weight: 600;
-        backdrop-filter: blur(8px);
-
-        &.age {
-          background: rgba(255, 255, 255, 0.9);
-          color: #333;
-        }
-
-        &.score {
-          background: var(--primary);
-          color: var(--on-primary);
-        }
-      }
+    span {
+      padding: 0.25rem 0.5rem;
+      font-size: 0.75rem;
+      font-weight: 600;
     }
 
-    .play {
-      position: absolute;
-      top: 35%;
-      left: 50%;
-      transform: translate(-50%, -50%) scale(0.8);
-      width: 3.5rem;
-      height: 3.5rem;
-      border-radius: 50%;
-      background: var(--primary);
-      border: none;
-      color: var(--on-primary);
-      font-size: 1.25rem;
-      cursor: pointer;
-      transition: all 0.3s ease;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: var(--glow);
-      z-index: 2;
-      opacity: 0;
+    .age {
+      background: rgb(255 255 255 / 0.9);
+      color: var(--on-accent);
+    }
 
-      &:hover {
-        transform: translate(-50%, -50%) scale(1.1);
-      }
+    .score {
+      background: var(--accent);
+      color: var(--on-accent);
+    }
+  }
+
+  .play {
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 3.5rem;
+    height: 3.5rem;
+    border: none;
+    border-radius: 50%;
+    background: var(--accent);
+    color: var(--on-accent);
+    font-size: 1.25rem;
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.8);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+
+    &:hover {
+      transform: translate(-50%, -50%) scale(1.1);
     }
   }
 
   .details {
     position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
+    inset: auto 0 0;
+    z-index: 1;
     padding: 1.5rem;
-    background: linear-gradient(transparent, rgba(0, 0, 0, 0.95));
-    color: white;
+    background: linear-gradient(transparent, rgb(0 0 0 / 0.95));
+    color: #fff;
     opacity: 0;
     transform: translateY(20px);
-    transition: all 0.3s ease;
-    z-index: 1;
+    transition: opacity 0.3s ease, transform 0.3s ease;
 
     h3 {
-      margin: 0 0 0.5rem;
+      margin-bottom: 0.5rem;
       font-size: 1.25rem;
       font-weight: 600;
       line-height: 1.3;
     }
+  }
 
-    .meta {
-      display: flex;
-      gap: 1rem;
-      margin-bottom: 0.75rem;
-      font-size: 0.875rem;
-      opacity: 0.9;
+  .meta {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+    font-size: var(--t-small);
 
-      span {
-        display: flex;
-        align-items: center;
-        gap: 0.25rem;
-
-        &.quality {
-          background: var(--primary);
-          padding: 0.25rem 0.5rem;
-          border-radius: var(--radius-sm);
-          color: var(--on-primary);
-          font-weight: 600;
-        }
-      }
-    }
-
-    .synopsis {
-      font-size: 0.875rem;
-      margin: 0 0 0.75rem;
-      opacity: 0.9;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-      line-height: 1.5;
-    }
-
-    .genres {
-      display: flex;
-      gap: 0.5rem;
-      flex-wrap: wrap;
-
-      span {
-        padding: 0.25rem 0.75rem;
-        border-radius: var(--radius-sm);
-        background: rgba(255, 255, 255, 0.15);
-        font-size: 0.75rem;
-        backdrop-filter: blur(4px);
-        transition: all 0.2s ease;
-
-        &:hover {
-          background: rgba(255, 255, 255, 0.25);
-        }
-      }
+    .quality {
+      padding: 0.25rem 0.5rem;
+      background: var(--accent);
+      color: var(--on-accent);
+      font-weight: 600;
     }
   }
-}
 
-// Options Reference
-.options-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 1.5rem;
-  margin-top: 1rem;
-
-  .option {
-    background: var(--bg);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
-    padding: 1.5rem;
-    box-shadow: var(--shadow);
-
-    h3 {
-      margin: 0 0 0.75rem;
-      font-size: 1.1rem;
-      color: var(--accent-text);
-      font-family: var(--mono);
-    }
-
-    .type, .default {
-      font-size: 0.875rem;
-      color: var(--text-light);
-      margin-bottom: 0.5rem;
-
-      code {
-        background: var(--bg-alt);
-        padding: 0.125rem 0.375rem;
-        border-radius: var(--radius-sm);
-        font-size: 0.8125rem;
-        color: var(--text);
-      }
-    }
-
-    p {
-      margin: 0.75rem 0 0;
-      font-size: 0.875rem;
-      color: var(--text);
-      line-height: 1.5;
-    }
+  .synopsis {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    margin-bottom: 0.75rem;
+    font-size: var(--t-small);
+    line-height: 1.5;
+    opacity: 0.9;
   }
-}
 
-@media screen and (max-width: 768px) {
-  .options-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-// Documentation navigation
-.doc-nav {
-  position: sticky;
-  top: 0;
-  background: var(--bg);
-  padding: 0.9rem 0;
-  margin-bottom: 2rem;
-  border-block: var(--rule) solid var(--text);
-  font-family: var(--mono);
-  font-size: 0.8rem;
-  z-index: 100;
-
-  ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
+  .genres {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.25rem 1.5rem;
+    gap: 0.5rem;
 
-    ul {
-      display: none;
-      position: absolute;
-      background: var(--text);
-      color: var(--bg);
-      padding: 0.9rem 1rem;
-      white-space: nowrap;
+    span {
+      padding: 0.25rem 0.75rem;
+      background: rgb(255 255 255 / 0.15);
+      font-size: 0.75rem;
     }
-  }
-
-  li {
-    position: relative;
-
-    &:hover > ul,
-    &:focus-within > ul {
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-    }
-  }
-
-  a {
-    text-decoration: none;
   }
 }
 
-// Documentation sections
-.container {
-  counter-reset: section;
-}
-
-section {
-  display: flex;
-  flex-direction: column;
-  counter-increment: section;
-
-  scroll-margin-top: 5rem;
-
-  example {
-    scroll-margin-top: 5rem;
-
-    &:not(:last-child) {
-      margin-bottom: 4rem;
-    }
-  }
-
-  > h2 {
-    font-size: clamp(2rem, 4.8vw, 3.4rem);
-    font-weight: 700;
-    line-height: 1;
-    letter-spacing: -0.04em;
-    margin-bottom: 0rem;
-    margin-top: 0rem;
-
-    &::before {
-      content: counter(section, decimal-leading-zero);
-      content: counter(section, decimal-leading-zero) / "";
-      display: block;
-      margin-bottom: 1.1rem;
-      color: var(--accent-text);
-      font-family: var(--mono);
-      font-size: 0.8rem;
-      font-weight: 500;
-      line-height: 1;
-      letter-spacing: 0.08em;
-    }
-  }
-
-  > small {
-    display: block;
-    color: var(--text-light);
-    font-size: 1.1rem;
-    margin-top: 0.9rem;
-    margin-bottom: 2rem;
-  }
-}
-
-// Module slides
-.module-slide {
-  height: 300px;
+.module-slide,
+.nav-demo-slide {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  background: var(--bg-alt);
-  border-radius: var(--radius-lg);
-  border: 1px solid var(--border);
 
   h3 {
-    font-size: 2rem;
-    margin: 0 0 1rem;
-  }
-
-  p {
-    color: var(--text-light);
-    font-size: 1.1rem;
-    margin: 0;
+    margin-bottom: 1rem;
+    font-size: var(--t-title);
+    letter-spacing: -0.04em;
   }
 }
 
-// Custom navigation demo
+.module-slide {
+  height: 300px;
+  border: 1px solid var(--line);
+  background: var(--band);
+
+  p {
+    color: var(--muted);
+  }
+}
+
+// Custom navigation demo: dark text on its coloured slides
+.nav-demo-slide {
+  height: 100%;
+  color: var(--on-accent);
+}
+
 .custom-pagination {
-  gap: .7rem;
-  display: flex;
   position: absolute;
   bottom: 1rem;
-  width: 100%;
+  display: flex;
   justify-content: center;
+  gap: 0.7rem;
+  width: 100%;
 
   button {
-    font-size: 0;
-    border: none;
     padding: 20px 0;
+    border: none;
     background: transparent;
-    cursor: pointer;
+    font-size: 0;
 
     &::after {
       content: '';
       display: block;
       width: 3rem;
       height: 0.3rem;
-      padding: 0;
-      border-radius: 0;
-      background: rgba(0, 0, 0, 0.2);
-      transition: all 0.3s ease;
-      font-size: 0px;
+      background: rgb(0 0 0 / 0.2);
       transform: translateY(2px);
+      transition: all 0.3s ease;
     }
 
     &[aria-current="true"]::after {
-      background: var(--primary);
+      background: var(--accent);
     }
 
     &:hover::after {
-      background: var(--primary-dark);
+      background: var(--on-accent);
       transform: none;
     }
   }
@@ -1349,16 +981,13 @@ section {
     position: absolute;
     top: 1rem;
     right: 1rem;
-    background: var(--bg);
-    padding: 0.5rem 1rem;
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow);
     margin: 0;
+    padding: 0.5rem 1rem;
+    background: var(--bg);
   }
 
   &::part(current) {
     font-size: 2rem;
-    color: var(--text);
   }
 
   &::part(buttons) {
@@ -1372,17 +1001,16 @@ section {
 }
 
 .custom-nav-button {
-  border-radius: 30px;
-  pointer-events: auto;
-  background: var(--secondary);
-  box-shadow: var(--shadow);
-  color: #333;
-  padding: 8px;
   position: absolute;
   top: 50%;
-  transform: translateY(-50%);
-  border: none;
   left: 1rem;
+  padding: 8px;
+  border: none;
+  border-radius: 30px;
+  background: var(--accent);
+  color: var(--on-accent);
+  pointer-events: auto;
+  transform: translateY(-50%);
 
   &[disabled] {
     opacity: 0.5;
@@ -1395,26 +1023,5 @@ section {
 
   &[modifier="2"] {
     transform: translateY(50px);
-  }
-}
-
-.nav-demo-slide {
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  background: var(--bg-alt);
-
-  h3 {
-    font-size: 2rem;
-    margin: 0 0 1rem;
-  }
-
-  p {
-    color: var(--text-light);
-    font-size: 1.1rem;
-    margin: 0;
   }
 }

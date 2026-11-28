@@ -18,3 +18,4 @@ Snap Carousel (`snap-carousel.js` on npm) is a zero-dependency `<snap-carousel>`
 ## Working on it
 
 - [Development and release](/documentation/5/development-and-release): commands, build outputs, branches, publishing
+- [Demo site](/documentation/6/demo-site): the page in `docs/`, its layout and its styling on the shared design system

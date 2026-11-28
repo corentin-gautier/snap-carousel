@@ -15,7 +15,7 @@ type: specification
 | `src/host.css` | Shadow root styles: host grid, slotted scroller, parts placement |
 | `src/style.css` | Document styles: slides and native pseudo-elements |
 | `src/types/**/*.d.ts` | Hand-maintained types, copied to `dist/types/` |
-| `src/index.html`, `src/main.scss` | Demo page |
+| `src/index.html`, `src/main.scss` | Demo page, see [Demo site](/documentation/6/demo-site) |
 
 ## Public entries
 

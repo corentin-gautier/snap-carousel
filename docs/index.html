@@ -39,12 +39,12 @@
 
   <!-- Favicon -->
   <link rel="icon"
-    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 fill=%22%23c8f031%22/><path d=%22M5 11h9v10H5zM16 11h9v10h-9zM27 11h2v10h-2z%22 fill=%22%23111210%22/></svg>">
-  <meta name="theme-color" content="#f4f3ee" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e0f0c" media="(prefers-color-scheme: dark)">
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 fill=%22%23c8f031%22/><path d=%22M5 11h9v10H5zM16 11h9v10h-9zM27 11h2v10h-2z%22 fill=%22%23111110%22/></svg>">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#111110">
 
-  <!-- Styles -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.6.0/styles/atom-one-dark.min.css">
+  <!-- Styles: the shared design system, then this site's own -->
+  <link rel="stylesheet" href="https://corentingautier.dev/design-system/ds.css">
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -71,54 +71,70 @@
 </head>
 
 <body>
-  <header>
-    <svg width="366" height="103" viewBox="0 0 366 103" fill="currentColor" aria-hidden="true"
-      xmlns="http://www.w3.org/2000/svg">
-      <path d="M0 0h159v103H0zM170 0h159v103H170zM339 0h27v103h-27z" />
-    </svg>
+  <a class="skip-link" href="#content">Skip to content</a>
 
-    <h1>Snap <em>Carousel</em></h1>
-    <p>A lightweight CSS scroll snap carousel. A zero-dependency custom element built on scroll-snap and
-      scroll-padding, configured entirely through HTML attributes.</p>
-    <p class="header-links">
-      <a href="https://github.com/corentin-gautier/snap-carousel" rel="noopener" target="_blank">Snap Carousel on GitHub</a> ·
-      <a href="https://www.npmjs.com/package/snap-carousel.js" rel="noopener" target="_blank">npm</a> ·
-      by <a href="https://corentingautier.dev/">Corentin Gautier</a>
-    </p>
-    <aside class="support" aria-label="Support the project">
-      <svg class="support__cup" viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path fill="currentColor" d="M2.5 5.5h15v7.5a5 5 0 0 1-5 5h-5a5 5 0 0 1-5-5z"/><path fill="none" stroke="currentColor" stroke-width="2" d="M17.5 8h1.25a2.75 2.75 0 0 1 0 5.5H17.5"/><path fill="#ff5e5b" d="M10 15c-2-1.3-3.6-2.7-3.6-4.4a1.9 1.9 0 0 1 3.6-.9 1.9 1.9 0 0 1 3.6.9c0 1.7-1.6 3.1-3.6 4.4z"/></svg>
-      <p><strong>Snap Carousel is free and open source.</strong> If it saves you time on your projects, you can support its development with a coffee on Ko-fi.</p>
-      <a class="button support__btn" href="https://ko-fi.com/corentingautier" rel="noopener" target="_blank">Support on Ko-fi</a>
-    </aside>
-  </header>
-
-  <div class="container">
-    <nav class="doc-nav">
-      <ul>
-        <li><a href="#getting-started">Getting Started</a></li>
-        <li><a href="#basic-usage">Basic Usage</a></li>
-        <li><a href="#examples">Examples</a>
-          <ul>
-            <li><a href="#product-showcase">Product Showcase</a></li>
-            <li><a href="#testimonials">Testimonials</a></li>
-            <li><a href="#image-gallery">Image Gallery</a></li>
-            <li><a href="#real-estate-listings">Real Estate Listings</a></li>
-            <li><a href="#product-comparison">Product Comparison</a></li>
-            <li><a href="#film-showcase">Film Showcase</a></li>
-            <li><a href="#customization">Customization</a></li>
-            <li><a href="#localized-labels">Localized Labels</a></li>
-          </ul>
-        </li>
+  <header class="site-header grid grid--band">
+    <a class="wordmark" href="./" aria-label="Snap Carousel, home">
+      <span class="wordmark__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="28" height="28">
+          <path d="M5 11h9v10H5zM16 11h9v10h-9zM27 11h2v10h-2z" fill="currentColor" />
+        </svg>
+      </span>
+      <span>Snap Carousel</span>
+    </a>
+    <nav aria-label="Documentation">
+      <ul class="nav">
+        <li><a href="#getting-started">Start</a></li>
+        <li><a href="#basic-usage">Usage</a></li>
+        <li><a href="#examples">Examples</a></li>
         <li><a href="#styling">Styling</a></li>
-        <li><a href="#module-structure">Module Structure</a></li>
-        <li><a href="#options">Options Reference</a></li>
+        <li><a href="#module-structure">Modules</a></li>
+        <li><a href="#options">Options</a></li>
       </ul>
     </nav>
+    <p class="site-header__end tag"><a href="https://github.com/corentin-gautier/snap-carousel" rel="noopener" target="_blank">GitHub</a></p>
+  </header>
 
-    <section id="getting-started">
-      <h2>Getting Started</h2>
-      <small>Quick setup guide to get you started with Snap Carousel</small>
-      <pre><code class="language-html">&lt;!-- Load the module once, it registers &lt;snap-carousel&gt; --&gt;
+  <main id="content">
+
+    <section class="hero section grid">
+      <svg class="hero__waves" data-waves></svg>
+      <p class="hero__kicker tag">snap-carousel.js · custom element · MIT</p>
+      <h1 class="hero__title display">Snap <span class="mark">Carousel</span></h1>
+
+      <ul class="hero__facts facts">
+        <li><span class="tag">core</span><strong>4 kB gzip</strong></li>
+        <li><span class="tag">dependencies</span><strong>0</strong></li>
+        <li><span class="tag">configured in</span><strong>HTML attributes</strong></li>
+      </ul>
+
+      <div class="hero__text">
+        <p>A lightweight CSS scroll snap carousel. A zero-dependency custom element built on scroll-snap and
+          scroll-padding, configured entirely through HTML attributes.</p>
+        <p class="links">
+          <a href="https://github.com/corentin-gautier/snap-carousel" rel="noopener" target="_blank">Snap Carousel on GitHub</a>
+          <a href="https://www.npmjs.com/package/snap-carousel.js" rel="noopener" target="_blank">npm</a>
+          <span>by <a href="https://corentingautier.dev/">Corentin Gautier</a></span>
+        </p>
+      </div>
+
+      <aside class="support" aria-label="Support the project">
+        <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path fill="currentColor" d="M2.5 5.5h15v7.5a5 5 0 0 1-5 5h-5a5 5 0 0 1-5-5z"/><path fill="none" stroke="currentColor" stroke-width="2" d="M17.5 8h1.25a2.75 2.75 0 0 1 0 5.5H17.5"/><path fill="#ff5e5b" d="M10 15c-2-1.3-3.6-2.7-3.6-4.4a1.9 1.9 0 0 1 3.6-.9 1.9 1.9 0 0 1 3.6.9c0 1.7-1.6 3.1-3.6 4.4z"/></svg>
+        <p><strong>Snap Carousel is free and open source.</strong> If it saves you time on your projects, you can support its development with a coffee on Ko-fi.</p>
+        <a class="button" href="https://ko-fi.com/corentingautier" rel="noopener" target="_blank">Support on Ko-fi</a>
+      </aside>
+    </section>
+
+    <div class="grid"><svg class="rule" data-rule></svg></div>
+
+    <section id="getting-started" class="section grid">
+      <div class="sec-head">
+        <h2 class="section-title">Getting Started</h2>
+        <p>Quick setup guide to get you started with Snap Carousel</p>
+      </div>
+      <div class="example example--plain">
+        <div class="example__body prose">
+          <pre><code class="language-html">&lt;!-- Load the module once, it registers &lt;snap-carousel&gt; --&gt;
 &lt;script type="module" src="https://unpkg.com/snap-carousel.js@2"&gt;&lt;/script&gt;
 
 &lt;!-- Controls and nav are downloaded only because this carousel uses them --&gt;
@@ -129,15 +145,19 @@
     &lt;div&gt;Slide 3&lt;/div&gt;
   &lt;/div&gt;
 &lt;/snap-carousel&gt;</code></pre>
-      <p>Buttons and dots come without visual styles. See <a href="#styling">Styling</a> to make them match your design.
-      </p>
+          <p>Buttons and dots come without visual styles. See <a href="#styling">Styling</a> to make them match your
+            design.</p>
+        </div>
+      </div>
     </section>
 
-    <section id="basic-usage">
-      <example>
-        <div>
-          <h2>Basic Usage</h2>
-          <small>Core features with smooth scrolling and autoplay</small>
+    <section id="basic-usage" class="section grid">
+      <div class="sec-head">
+        <h2 class="section-title">Basic Usage</h2>
+        <p>Core features with smooth scrolling and autoplay</p>
+      </div>
+      <article class="example example--plain">
+        <div class="example__body prose">
           <pre><code class="language-html">&lt;snap-carousel
     displayed="1"
     per-page="1"
@@ -165,17 +185,33 @@
             <li data-slide="6"></li>
           </ul>
         </snap-carousel>
-      </example>
+      </article>
     </section>
 
-    <section id="examples">
-      <h2>Examples</h2>
-      <small>Real-world examples and use cases</small>
-
-      <example id="product-showcase">
+    <section id="examples" class="section grid">
+      <div class="sec-head">
+        <h2 class="section-title">Examples</h2>
         <div>
-          <h2>Product Showcase</h2>
-          <small>Responsive product grid with loop</small>
+          <p class="muted">Real-world examples and use cases</p>
+          <ul class="links">
+            <li><a href="#product-showcase">Product Showcase</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#image-gallery">Image Gallery</a></li>
+            <li><a href="#real-estate-listings">Real Estate Listings</a></li>
+            <li><a href="#product-comparison">Product Comparison</a></li>
+            <li><a href="#film-showcase">Film Showcase</a></li>
+            <li><a href="#customization">Customization</a></li>
+            <li><a href="#localized-labels">Localized Labels</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <article class="example" id="product-showcase">
+        <div class="example__head">
+          <h3 class="example__title">Product Showcase</h3>
+          <p class="small muted">Responsive product grid with loop</p>
+        </div>
+        <div class="example__body prose">
           <pre><code class="language-html">&lt;snap-carousel
   displayed="3"
   per-page="2"
@@ -240,12 +276,14 @@
             </li>
           </ul>
         </snap-carousel>
-      </example>
+      </article>
 
-      <example id="testimonials">
-        <div>
-          <h2>Testimonials</h2>
-          <small>Auto-playing testimonials with pause on hover</small>
+      <article class="example" id="testimonials">
+        <div class="example__head">
+          <h3 class="example__title">Testimonials</h3>
+          <p class="small muted">Auto-playing testimonials with pause on hover</p>
+        </div>
+        <div class="example__body prose">
           <pre><code class="language-html">&lt;snap-carousel
   displayed="1"
   gap="2rem"
@@ -297,12 +335,14 @@
             </li>
           </ul>
         </snap-carousel>
-      </example>
+      </article>
 
-      <example id="image-gallery">
-        <div>
-          <h2>Image Gallery</h2>
-          <small>Full-width gallery with captions</small>
+      <article class="example" id="image-gallery">
+        <div class="example__head">
+          <h3 class="example__title">Image Gallery</h3>
+          <p class="small muted">Full-width gallery with captions</p>
+        </div>
+        <div class="example__body prose">
           <pre><code class="language-html">&lt;snap-carousel
   displayed="1"
   nav
@@ -338,12 +378,14 @@
             </li>
           </ul>
         </snap-carousel>
-      </example>
+      </article>
 
-      <example id="real-estate-listings">
-        <div>
-          <h2>Real Estate Listings</h2>
-          <small>Property showcase with detailed information cards</small>
+      <article class="example" id="real-estate-listings">
+        <div class="example__head">
+          <h3 class="example__title">Real Estate Listings</h3>
+          <p class="small muted">Property showcase with detailed information cards</p>
+        </div>
+        <div class="example__body prose">
           <pre><code class="language-html">&lt;snap-carousel
   displayed="2"
   per-page="1"
@@ -428,12 +470,14 @@
             </li>
           </ul>
         </snap-carousel>
-      </example>
+      </article>
 
-      <example id="product-comparison">
-        <div>
-          <h2>Product Comparison</h2>
-          <small>Multi-row feature comparison with sticky headers</small>
+      <article class="example" id="product-comparison">
+        <div class="example__head">
+          <h3 class="example__title">Product Comparison</h3>
+          <p class="small muted">Multi-row feature comparison with sticky headers</p>
+        </div>
+        <div class="example__body prose">
           <pre><code class="language-html">&lt;snap-carousel
   displayed="3"
   per-page="1"
@@ -562,12 +606,14 @@
             </li>
           </ul>
         </snap-carousel>
-      </example>
+      </article>
 
-      <example id="film-showcase">
-        <div>
-          <h2>Film Showcase</h2>
-          <small>Netflix-style movie carousel with hover details</small>
+      <article class="example" id="film-showcase">
+        <div class="example__head">
+          <h3 class="example__title">Film Showcase</h3>
+          <p class="small muted">Netflix-style movie carousel with hover details</p>
+        </div>
+        <div class="example__body prose">
           <pre><code class="language-html">&lt;snap-carousel
     displayed="3"
     per-page="3"
@@ -842,12 +888,14 @@
             </li>
           </ul>
         </snap-carousel>
-      </example>
+      </article>
 
-      <example id="customization">
-        <div>
-          <h2>Custom Navigation & addictionnal options</h2>
-          <small>Showcase of customized navigation styles and additional options</small>
+      <article class="example" id="customization">
+        <div class="example__head">
+          <h3 class="example__title">Custom Navigation & additional options</h3>
+          <p class="small muted">Showcase of customized navigation styles and additional options</p>
+        </div>
+        <div class="example__body prose">
           <pre><code class="language-html">&lt;snap-carousel
     displayed="1"
     controls
@@ -885,18 +933,18 @@
       height: 0.3rem;
       padding: 0;
       border-radius: 0;
-      background: var(--border);
+      background: rgb(0 0 0 / 0.2);
       transition: all 0.3s ease;
       font-size: 0px;
       transform: translateY(2px);
     }
 
     .custom-pagination [aria-current="true"]::after {
-      background: var(--primary);
+      background: var(--accent);
     }
 
     .custom-pagination button:hover::after {
-      background: var(--primary-dark);
+      background: var(--on-accent);
       transform: none;
     }
 
@@ -910,9 +958,8 @@
     .custom-nav-button {
       border-radius: 30px;
       pointer-events: auto;
-      background: var(--secondary);
-      box-shadow: var(--shadow);
-      color: #333;
+      background: var(--accent);
+      color: var(--on-accent);
       padding: 8px;
 
       position: absolute;
@@ -941,14 +988,11 @@
       right: 1rem;
       background: var(--bg);
       padding: 0.5rem 1rem;
-      border-radius: var(--radius-lg);
-      box-shadow: var(--shadow);
       margin: 0;
     }
 
     .custom-nav-carousel::part(current) {
       font-size: 2rem;
-      color: var(--text);
     }
 
     .custom-nav-carousel::part(buttons) {
@@ -962,7 +1006,7 @@
   &lt;/style&gt;
   &lt;ul slot="scroller"&gt;
     &lt;li style="position: sticky;left: 0;top: 0;"&gt;
-      &lt;div style="background: var(--primary); color: #FFF; padding: 1rem; border-radius: var(--radius-md);position: absolute;width: 200px;top:2rem;left:2rem;"&gt;
+      &lt;div style="background: var(--accent); color: var(--on-accent); padding: 1rem;position: absolute;width: 200px;top:2rem;left:2rem;"&gt;
         This item is not counted as a slide
       &lt;/div&gt;
     &lt;/li&gt;
@@ -1000,7 +1044,7 @@
           <ul slot="scroller">
             <li style="position: sticky;left: 0;top: 0;">
               <div
-                style="background: var(--primary); color: #FFF; padding: 1rem; border-radius: var(--radius-md);position: absolute;width: 200px;top:2rem;left:2rem;">
+                style="background: var(--accent); color: var(--on-accent); padding: 1rem;position: absolute;width: 200px;top:2rem;left:2rem;">
                 This item is not counted as a slide
               </div>
             </li>
@@ -1055,12 +1099,14 @@
           </span>
 
         </snap-carousel>
-      </example>
+      </article>
 
-      <example id="localized-labels">
-        <div>
-          <h2>Localized Labels</h2>
-          <small>Button text set from attributes, and changed at a breakpoint</small>
+      <article class="example" id="localized-labels">
+        <div class="example__head">
+          <h3 class="example__title">Localized Labels</h3>
+          <p class="small muted">Button text set from attributes, and changed at a breakpoint</p>
+        </div>
+        <div class="example__body prose">
           <pre><code class="language-html">&lt;snap-carousel
     controls
     nav
@@ -1082,17 +1128,21 @@
             <li data-slide="4"></li>
           </ul>
         </snap-carousel>
-      </example>
+      </article>
     </section>
 
-    <section id="styling">
-      <h2>Styling</h2>
-      <small>Buttons and dots ship without visual styles, here is how to style them</small>
+    <section id="styling" class="section grid">
+      <div class="sec-head">
+        <h2 class="section-title">Styling</h2>
+        <p>Buttons and dots ship without visual styles, here is how to style them</p>
+      </div>
 
-      <example id="styling-versions">
-        <div>
-          <h2>Two versions of the same buttons</h2>
-          <small>The browser draws them when it can, JavaScript does otherwise</small>
+      <article class="example" id="styling-versions">
+        <div class="example__head">
+          <h3 class="example__title">Two versions of the same buttons</h3>
+          <p class="small muted">The browser draws them when it can, JavaScript does otherwise</p>
+        </div>
+        <div class="example__body prose">
           <p>In Chrome and Edge, the default prev/next buttons and nav dots are drawn by the browser with the CSS
             carousel pseudo-elements <code>::scroll-button()</code> and <code>::scroll-marker</code>, so no JavaScript
             is downloaded for them. Other browsers download the JS version, made of regular buttons in the carousel's
@@ -1111,107 +1161,62 @@
               whole view</li>
           </ul>
         </div>
-      </example>
+      </article>
 
-      <example id="styling-parts">
-        <div>
-          <h2>1. JS version: <code>::part()</code></h2>
-          <small>Used by Safari, Firefox, and Chrome/Edge carousels that need the JS version</small>
+      <article class="example" id="styling-parts">
+        <div class="example__head">
+          <h3 class="example__title">1. JS version: <code>::part()</code></h3>
+          <p class="small muted">Used by Safari, Firefox, and Chrome/Edge carousels that need the JS version</p>
         </div>
-        <div class="options-grid">
-          <div class="option">
-            <h3>::part(button)</h3>
-            <p>Every default button: prev, next and dots.</p>
-          </div>
-          <div class="option">
-            <h3>::part(prev-button)<br>::part(next-button)</h3>
-            <p>The prev and next buttons. Also available together as <code>::part(control-button)</code>.</p>
-          </div>
-          <div class="option">
-            <h3>::part(prev-label)<br>::part(next-label)</h3>
-            <p>The text inside the prev and next buttons. Hide it to show only a slotted icon: the button keeps its
-              label as accessible name.</p>
-          </div>
-          <div class="option">
-            <h3>::part(buttons)</h3>
-            <p>The row holding prev and next, a flex row with one button at each end.</p>
-          </div>
-          <div class="option">
-            <h3>::part(nav)</h3>
-            <p>The container of the dots.</p>
-          </div>
-          <div class="option">
-            <h3>::part(nav-button)</h3>
-            <p>Each dot, a button showing its page number.</p>
-          </div>
-          <div class="option">
-            <h3>::part(active)</h3>
-            <p>The dot of the current page.</p>
-          </div>
-          <div class="option">
-            <h3>::part(pager)</h3>
-            <p>The pager, with <code>::part(current)</code>, <code>::part(page-sep)</code> and
-              <code>::part(total)</code>. The pager is always JS.
-            </p>
-          </div>
-        </div>
-        <div>
+        <div class="example__body prose">
+          <ul class="list">
+            <li><strong><code>::part(button)</code></strong> Every default button: prev, next and dots.</li>
+            <li><strong><code>::part(prev-button)</code> <code>::part(next-button)</code></strong> The prev and next buttons. Also available together as <code>::part(control-button)</code>.</li>
+            <li><strong><code>::part(prev-label)</code> <code>::part(next-label)</code></strong> The text inside the prev and next buttons. Hide it to show only a slotted icon: the button keeps its label as accessible name.</li>
+            <li><strong><code>::part(buttons)</code></strong> The row holding prev and next, a flex row with one button at each end.</li>
+            <li><strong><code>::part(nav)</code></strong> The container of the dots.</li>
+            <li><strong><code>::part(nav-button)</code></strong> Each dot, a button showing its page number.</li>
+            <li><strong><code>::part(active)</code></strong> The dot of the current page.</li>
+            <li><strong><code>::part(pager)</code></strong> The pager, with <code>::part(current)</code>, <code>::part(page-sep)</code> and <code>::part(total)</code>. The pager is always JS.</li>
+          </ul>
           <p>States work as usual on parts: <code>::part(prev-button):disabled</code>,
-            <code>::part(nav-button):hover</code>, <code>::part(nav-button):focus-visible</code>.
-          </p>
+            <code>::part(nav-button):hover</code>, <code>::part(nav-button):focus-visible</code>.</p>
         </div>
-      </example>
+      </article>
 
-      <example id="styling-native">
-        <div>
-          <h2>2. Native version: <code>::scroll-button()</code> and <code>::scroll-marker</code></h2>
-          <small>Used by Chrome and Edge 135+. The pseudo-elements belong to the scroller, marked with the
-            <code>snpc-s</code> attribute</small>
+      <article class="example" id="styling-native">
+        <div class="example__head">
+          <h3 class="example__title">2. Native version: <code>::scroll-button()</code> and <code>::scroll-marker</code></h3>
+          <p class="small muted">Used by Chrome and Edge 135+. The pseudo-elements belong to the scroller, marked with the
+            <code>snpc-s</code> attribute</p>
         </div>
-        <div class="options-grid">
-          <div class="option">
-            <h3>[snpc-s]::scroll-button(*)</h3>
-            <p>Both prev and next. Target one with <code>(inline-start)</code> and <code>(inline-end)</code>, or
-              <code>(block-start)</code> and <code>(block-end)</code> on vertical carousels.
-            </p>
-          </div>
-          <div class="option">
-            <h3>[snpc-s]::scroll-button(*):disabled</h3>
-            <p>A button at the start or end of the carousel.</p>
-          </div>
-          <div class="option">
-            <h3>[snpc-s]::scroll-marker-group</h3>
-            <p>The container of the dots. <strong>Set its <code>height</code></strong>: the browser gives it size
-              containment, so it doesn't grow with its dots. It defaults to <code>1.25rem</code>.</p>
-          </div>
-          <div class="option">
-            <h3>[snpc-s] &gt; *::scroll-marker</h3>
-            <p>Each dot. Dots are links: add <code>box-sizing: border-box</code> and <code>text-decoration: none</code>
-              to match a button.</p>
-          </div>
-          <div class="option">
-            <h3>[snpc-s] &gt; *::scroll-marker:target-current</h3>
-            <p>The dot of the current page.</p>
-          </div>
-        </div>
-        <div>
+        <div class="example__body prose">
+          <ul class="list">
+            <li><strong><code>[snpc-s]::scroll-button(*)</code></strong> Both prev and next. Target one with <code>(inline-start)</code> and <code>(inline-end)</code>, or <code>(block-start)</code> and <code>(block-end)</code> on vertical carousels.</li>
+            <li><strong><code>[snpc-s]::scroll-button(*):disabled</code></strong> A button at the start or end of the carousel.</li>
+            <li><strong><code>[snpc-s]::scroll-marker-group</code></strong> The container of the dots. <strong>Set its <code>height</code></strong>: the browser gives it size containment, so it doesn't grow with its dots. It defaults to <code>1.25rem</code>.</li>
+            <li><strong><code>[snpc-s] &gt; *::scroll-marker</code></strong> Each dot. Dots are links: add <code>box-sizing: border-box</code> and <code>text-decoration: none</code> to match a button.</li>
+            <li><strong><code>[snpc-s] &gt; *::scroll-marker:target-current</code></strong> The dot of the current page.</li>
+          </ul>
           <p>Only the first slide of each page gets a dot, so <code>&gt; *::scroll-marker</code> is enough to target
             them all.</p>
         </div>
-      </example>
+      </article>
 
-      <example id="styling-both">
-        <div>
-          <h2>Styling both</h2>
-          <small>The same look written for each version</small>
+      <article class="example" id="styling-both">
+        <div class="example__head">
+          <h3 class="example__title">Styling both</h3>
+          <p class="small muted">The same look written for each version</p>
+        </div>
+        <div class="example__body prose">
           <pre><code class="language-css">/* 1. JS version */
 .styled-carousel::part(prev-button),
 .styled-carousel::part(next-button) {
   padding: .5rem 1.25rem;
   border: 0;
   border-radius: 99rem;
-  background: #111210;
-  color: #f4f3ee;
+  background: #f0efe9;
+  color: #111110;
   font-weight: 600;
   cursor: pointer;
 }
@@ -1232,13 +1237,13 @@
   padding: 0;
   border: 0;
   border-radius: 99rem;
-  background: #c9c9be;
+  background: #3d3d38;
   font-size: 0;
   cursor: pointer;
 }
 .styled-carousel::part(active) {
   width: 2.5rem;
-  background: #111210;
+  background: #f0efe9;
 }
 
 /* 2. Native version */
@@ -1246,8 +1251,8 @@
   padding: .5rem 1.25rem;
   border: 0;
   border-radius: 99rem;
-  background: #111210;
-  color: #f4f3ee;
+  background: #f0efe9;
+  color: #111110;
   font-weight: 600;
   cursor: pointer;
 }
@@ -1267,14 +1272,14 @@
   width: 1.5rem;
   height: .5rem;
   border-radius: 99rem;
-  background: #c9c9be;
+  background: #3d3d38;
   font-size: 0;
   text-decoration: none;
   cursor: pointer;
 }
 .styled-carousel [snpc-s] &gt; *::scroll-marker:target-current {
   width: 2.5rem;
-  background: #111210;
+  background: #f0efe9;
 }</code></pre>
           <p><strong>Keep the two versions in separate rules.</strong> A browser drops a whole rule when it doesn't know
             one of its selectors, so <code>.a::part(prev-button), .a [snpc-s]::scroll-button(*) { … }</code> would be
@@ -1309,16 +1314,20 @@
             <li data-slide="4"></li>
           </ul>
         </snap-carousel>
-      </example>
+      </article>
     </section>
 
-    <section id="module-structure">
-      <h2>Module Structure</h2>
-      <small>Different ways to import and use the carousel features</small>
+    <section id="module-structure" class="section grid">
+      <div class="sec-head">
+        <h2 class="section-title">Module Structure</h2>
+        <p>Different ways to import and use the carousel features</p>
+      </div>
 
-      <example>
-        <div>
-          <h3>1. Basic Usage (features loaded on demand)</h3>
+      <article class="example">
+        <div class="example__head">
+          <h3 class="example__title">1. Basic Usage (features loaded on demand)</h3>
+        </div>
+        <div class="example__body prose">
           <pre><code class="language-html">&lt;!-- Registers &lt;snap-carousel&gt;, controls and nav are fetched when used --&gt;
 &lt;script type="module" src="https://unpkg.com/snap-carousel.js@2"&gt;&lt;/script&gt;
 &lt;snap-carousel displayed="3" gap="20" controls nav&gt;
@@ -1329,18 +1338,26 @@
   &lt;/div&gt;
 &lt;/snap-carousel&gt;</code></pre>
         </div>
+      </article>
 
-        <div>
-          <h3>2. ES Modules Usage</h3>
+      <article class="example">
+        <div class="example__head">
+          <h3 class="example__title">2. ES Modules Usage</h3>
+        </div>
+        <div class="example__body prose">
           <pre><code class="language-javascript">// Registers &lt;snap-carousel&gt;, features are loaded on demand
 import 'snap-carousel.js';
 
 // The class is exported too, e.g. for instanceof checks
 import { SnapCarousel } from 'snap-carousel.js';</code></pre>
         </div>
+      </article>
 
-        <div>
-          <h3>3. Custom Build with Selected Features</h3>
+      <article class="example">
+        <div class="example__head">
+          <h3 class="example__title">3. Custom Build with Selected Features</h3>
+        </div>
+        <div class="example__body prose">
           <pre><code class="language-javascript">// The base entry has no side effects and registers nothing
 import { createCarousel } from 'snap-carousel.js/base';
 import { NavFeature } from 'snap-carousel.js/features/nav';
@@ -1355,9 +1372,13 @@ customElements.define('custom-carousel', CustomCarousel);
   &lt;div slot="scroller"&gt;...&lt;/div&gt;
 &lt;/custom-carousel&gt;</code></pre>
         </div>
+      </article>
 
-        <div>
-          <h3>4. Individual Features</h3>
+      <article class="example">
+        <div class="example__head">
+          <h3 class="example__title">4. Individual Features</h3>
+        </div>
+        <div class="example__body prose">
           <pre><code class="language-javascript">// Import specific features
 import { createCarousel } from 'snap-carousel.js/base';
 import { ControlsFeature } from 'snap-carousel.js/features/controls';
@@ -1372,9 +1393,13 @@ const FullCarousel = createCarousel(ControlsFeature, NavFeature, PagerFeature);
 customElements.define('minimal-carousel', MinimalCarousel);
 customElements.define('full-carousel', FullCarousel);</code></pre>
         </div>
+      </article>
 
-        <div>
-          <h3>5. With Module Bundlers</h3>
+      <article class="example">
+        <div class="example__head">
+          <h3 class="example__title">5. With Module Bundlers</h3>
+        </div>
+        <div class="example__body prose">
           <pre><code class="language-javascript">// main.js: features imported this way are bundled with your code
 import { createCarousel } from 'snap-carousel.js/base';
 import { ControlsFeature } from 'snap-carousel.js/features/controls';
@@ -1385,9 +1410,13 @@ customElements.define('my-carousel', MyCarousel);
 // Or keep on-demand loading: bundlers split the features into chunks
 import 'snap-carousel.js';</code></pre>
         </div>
+      </article>
 
-        <div>
-          <h3>6. Available Imports</h3>
+      <article class="example">
+        <div class="example__head">
+          <h3 class="example__title">6. Available Imports</h3>
+        </div>
+        <div class="example__body prose">
           <pre><code class="language-javascript">// Main entry, registers &lt;snap-carousel&gt;
 import { SnapCarousel, BaseCarousel, createCarousel } from 'snap-carousel.js';
 
@@ -1399,169 +1428,214 @@ import { ControlsFeature, controls } from 'snap-carousel.js/features/controls';
 import { NavFeature, nav } from 'snap-carousel.js/features/nav';
 import { PagerFeature, pager } from 'snap-carousel.js/features/pager';</code></pre>
         </div>
+      </article>
 
-        <div class="demo">
-          <snap-carousel displayed="1" controls nav>
-            <ul slot="scroller">
-              <li>
-                <div class="module-slide">
-                  <h3>Modular Design</h3>
-                  <p>Import only what you need</p>
-                </div>
-              </li>
-              <li>
-                <div class="module-slide">
-                  <h3>Tree Shaking</h3>
-                  <p>Optimize bundle size</p>
-                </div>
-              </li>
-              <li>
-                <div class="module-slide">
-                  <h3>Custom Features</h3>
-                  <p>Mix and match carousel features</p>
-                </div>
-              </li>
-            </ul>
-          </snap-carousel>
-        </div>
-      </example>
+      <div class="example">
+        <snap-carousel displayed="1" controls nav>
+          <ul slot="scroller">
+            <li>
+              <div class="module-slide">
+                <h3>Modular Design</h3>
+                <p>Import only what you need</p>
+              </div>
+            </li>
+            <li>
+              <div class="module-slide">
+                <h3>Tree Shaking</h3>
+                <p>Optimize bundle size</p>
+              </div>
+            </li>
+            <li>
+              <div class="module-slide">
+                <h3>Custom Features</h3>
+                <p>Mix and match carousel features</p>
+              </div>
+            </li>
+          </ul>
+        </snap-carousel>
+      </div>
     </section>
 
-    <section id="options">
-      <h2>Options Reference</h2>
-      <small>Complete list of available carousel options and their descriptions</small>
+    <div class="grid"><svg class="rule" data-rule></svg></div>
 
-      <example>
-        <div class="options-grid">
-          <div class="option">
-            <h3>displayed</h3>
-            <div class="type">Type: <code>number</code></div>
-            <div class="default">Default: <code>1</code></div>
+    <section id="options" class="section grid">
+      <div class="sec-head">
+        <h2 class="section-title">Options Reference</h2>
+        <p>Complete list of available carousel options and their descriptions</p>
+      </div>
+
+      <ul class="rows options">
+        <li>
+          <div class="row__head"><h3 class="row__title"><code>displayed</code></h3></div>
+          <div class="row__body">
+            <ul class="chips"><li>number</li></ul>
             <p>Number of items visible in the viewport at once.</p>
+            <p class="tag">Default: <code>1</code></p>
           </div>
-          <div class="option">
-            <h3>per-page</h3>
-            <div class="type">Type: <code>number</code></div>
-            <div class="default">Default: <code>1</code></div>
+        </li>
+        <li>
+          <div class="row__head"><h3 class="row__title"><code>per-page</code></h3></div>
+          <div class="row__body">
+            <ul class="chips"><li>number</li></ul>
             <p>Number of items to scroll per navigation action.</p>
+            <p class="tag">Default: <code>1</code></p>
           </div>
-          <div class="option">
-            <h3>gap</h3>
-            <div class="type">Type: <code>string</code></div>
-            <div class="default">Default: <code>"0"</code></div>
+        </li>
+        <li>
+          <div class="row__head"><h3 class="row__title"><code>gap</code></h3></div>
+          <div class="row__body">
+            <ul class="chips"><li>string</li></ul>
             <p>Space between carousel items (CSS units, e.g., "1rem", "16px").</p>
+            <p class="tag">Default: <code>"0"</code></p>
           </div>
-          <div class="option">
-            <h3>padding</h3>
-            <div class="type">Type: <code>string</code></div>
-            <div class="default">Default: <code>"0"</code></div>
-            <p>Inline Padding around the carousel viewport (CSS units, you can specify both left and right padding e.g.,
-              "0px 4rem").</p>
+        </li>
+        <li>
+          <div class="row__head"><h3 class="row__title"><code>padding</code></h3></div>
+          <div class="row__body">
+            <ul class="chips"><li>string</li></ul>
+            <p>Inline Padding around the carousel viewport (CSS units, you can specify both left and right padding e.g., "0px 4rem").</p>
+            <p class="tag">Default: <code>"0"</code></p>
           </div>
-          <div class="option">
-            <h3>controls</h3>
-            <div class="type">Type: <code>boolean</code></div>
-            <div class="default">Default: <code>false</code></div>
+        </li>
+        <li>
+          <div class="row__head"><h3 class="row__title"><code>controls</code></h3></div>
+          <div class="row__body">
+            <ul class="chips"><li>boolean</li></ul>
             <p>Show previous/next navigation buttons.</p>
+            <p class="tag">Default: <code>false</code></p>
           </div>
-          <div class="option">
-            <h3>nav</h3>
-            <div class="type">Type: <code>boolean</code></div>
-            <div class="default">Default: <code>false</code></div>
+        </li>
+        <li>
+          <div class="row__head"><h3 class="row__title"><code>nav</code></h3></div>
+          <div class="row__body">
+            <ul class="chips"><li>boolean</li></ul>
             <p>Show navigation dots for direct slide access.</p>
+            <p class="tag">Default: <code>false</code></p>
           </div>
-          <div class="option">
-            <h3>pager</h3>
-            <div class="type">Type: <code>boolean</code></div>
-            <div class="default">Default: <code>false</code></div>
+        </li>
+        <li>
+          <div class="row__head"><h3 class="row__title"><code>pager</code></h3></div>
+          <div class="row__body">
+            <ul class="chips"><li>boolean</li></ul>
             <p>Show current/total slides counter (e.g., "1 / 5").</p>
+            <p class="tag">Default: <code>false</code></p>
           </div>
-          <div class="option">
-            <h3>prev-label</h3>
-            <div class="type">Type: <code>string</code></div>
-            <div class="default">Default: <code>"Previous"</code></div>
+        </li>
+        <li>
+          <div class="row__head"><h3 class="row__title"><code>prev-label</code></h3></div>
+          <div class="row__body">
+            <ul class="chips"><li>string</li></ul>
             <p>Text and accessible name of the default previous button. <a href="#localized-labels">Example</a>.</p>
+            <p class="tag">Default: <code>"Previous"</code></p>
           </div>
-          <div class="option">
-            <h3>next-label</h3>
-            <div class="type">Type: <code>string</code></div>
-            <div class="default">Default: <code>"Next"</code></div>
+        </li>
+        <li>
+          <div class="row__head"><h3 class="row__title"><code>next-label</code></h3></div>
+          <div class="row__body">
+            <ul class="chips"><li>string</li></ul>
             <p>Text and accessible name of the default next button.</p>
+            <p class="tag">Default: <code>"Next"</code></p>
           </div>
-          <div class="option">
-            <h3>pager-separator</h3>
-            <div class="type">Type: <code>string</code></div>
-            <div class="default">Default: <code>" / "</code></div>
+        </li>
+        <li>
+          <div class="row__head"><h3 class="row__title"><code>pager-separator</code></h3></div>
+          <div class="row__body">
+            <ul class="chips"><li>string</li></ul>
             <p>Text between the current and total page numbers of the pager, e.g. <code>" of "</code>.</p>
+            <p class="tag">Default: <code>" / "</code></p>
           </div>
-          <div class="option">
-            <h3>loop</h3>
-            <div class="type">Type: <code>boolean</code></div>
-            <div class="default">Default: <code>false</code></div>
-            <p>Wrap from the last page to the first and back. Without it, navigation stops at the ends (autoplay still
-              rewinds).</p>
+        </li>
+        <li>
+          <div class="row__head"><h3 class="row__title"><code>loop</code></h3></div>
+          <div class="row__body">
+            <ul class="chips"><li>boolean</li></ul>
+            <p>Wrap from the last page to the first and back. Without it, navigation stops at the ends (autoplay still rewinds).</p>
+            <p class="tag">Default: <code>false</code></p>
           </div>
-          <div class="option">
-            <h3>autoplay</h3>
-            <div class="type">Type: <code>number</code></div>
-            <div class="default">Default: <code>0</code></div>
+        </li>
+        <li>
+          <div class="row__head"><h3 class="row__title"><code>autoplay</code></h3></div>
+          <div class="row__body">
+            <ul class="chips"><li>number</li></ul>
             <p>Autoplay interval in milliseconds (0 to disable).</p>
+            <p class="tag">Default: <code>0</code></p>
           </div>
-          <div class="option">
-            <h3>use-pause</h3>
-            <div class="type">Type: <code>boolean</code></div>
-            <div class="default">Default: <code>true</code></div>
+        </li>
+        <li>
+          <div class="row__head"><h3 class="row__title"><code>use-pause</code></h3></div>
+          <div class="row__body">
+            <ul class="chips"><li>boolean</li></ul>
             <p>Pause autoplay on hover and while the carousel has focus.</p>
+            <p class="tag">Default: <code>true</code></p>
           </div>
-          <div class="option">
-            <h3>behavior</h3>
-            <div class="type">Type: <code>string</code></div>
-            <div class="default">Default: <code>"smooth"</code></div>
+        </li>
+        <li>
+          <div class="row__head"><h3 class="row__title"><code>behavior</code></h3></div>
+          <div class="row__body">
+            <ul class="chips"><li>string</li></ul>
             <p>Scroll behavior ("smooth" or "auto").</p>
+            <p class="tag">Default: <code>"smooth"</code></p>
           </div>
-          <div class="option">
-            <h3>stop</h3>
-            <div class="type">Type: <code>boolean</code></div>
-            <div class="default">Default: <code>false</code></div>
+        </li>
+        <li>
+          <div class="row__head"><h3 class="row__title"><code>stop</code></h3></div>
+          <div class="row__body">
+            <ul class="chips"><li>boolean</li></ul>
             <p>Force stopping at each step. (scroll-snap-stop: always)</p>
+            <p class="tag">Default: <code>false</code></p>
           </div>
-          <div class="option">
-            <h3>vertical</h3>
-            <div class="type">Type: <code>boolean</code></div>
-            <div class="default">Default: <code>false</code></div>
+        </li>
+        <li>
+          <div class="row__head"><h3 class="row__title"><code>vertical</code></h3></div>
+          <div class="row__body">
+            <ul class="chips"><li>boolean</li></ul>
             <p>Enable vertical scrolling mode instead of horizontal.</p>
+            <p class="tag">Default: <code>false</code></p>
           </div>
-          <div class="option">
-            <h3>responsive</h3>
-            <div class="type">Type: <code>array</code></div>
-            <div class="default">Default: <code>[]</code></div>
-            <p>Settings applied above a viewport width (e.g., responsive='[{"breakpoint": "1024", "settings":
-              {"displayed": "2"}}]'). Option names are camelCase inside settings, e.g. <code>perPage</code>,
-              <code>prevLabel</code>.
-            </p>
+        </li>
+        <li>
+          <div class="row__head"><h3 class="row__title"><code>responsive</code></h3></div>
+          <div class="row__body">
+            <ul class="chips"><li>array</li></ul>
+            <p>Settings applied above a viewport width (e.g., responsive='[{"breakpoint": "1024", "settings": {"displayed": "2"}}]'). Option names are camelCase inside settings, e.g. <code>perPage</code>, <code>prevLabel</code>.</p>
+            <p class="tag">Default: <code>[]</code></p>
           </div>
-          <div class="option">
-            <h3>scrollbar</h3>
-            <div class="type">Type: <code>boolean</code></div>
-            <div class="default">Default: <code>false</code></div>
+        </li>
+        <li>
+          <div class="row__head"><h3 class="row__title"><code>scrollbar</code></h3></div>
+          <div class="row__body">
+            <ul class="chips"><li>boolean</li></ul>
             <p>Show scrollbar.</p>
+            <p class="tag">Default: <code>false</code></p>
           </div>
-          <div class="option">
-            <h3>sync</h3>
-            <div class="type">Type: <code>string</code></div>
-            <div class="default">Default: <code>null</code></div>
+        </li>
+        <li>
+          <div class="row__head"><h3 class="row__title"><code>sync</code></h3></div>
+          <div class="row__body">
+            <ul class="chips"><li>string</li></ul>
             <p>CSS selector for the carousel to sync with.</p>
+            <p class="tag">Default: <code>null</code></p>
           </div>
-        </div>
-      </example>
+        </li>
+      </ul>
     </section>
-  </div>
+  </main>
+
+  <footer class="site-footer grid">
+    <p>© Corentin Gautier · MIT license</p>
+    <p><a href="https://github.com/corentin-gautier/snap-carousel" rel="noopener" target="_blank">GitHub</a> ·
+      <a href="https://www.npmjs.com/package/snap-carousel.js" rel="noopener" target="_blank">npm</a> ·
+      <a href="https://corentingautier.dev/">corentingautier.dev</a></p>
+  </footer>
 
   <!-- Load the library, features are fetched when a carousel uses them -->
 
   <!-- Tell which version of the buttons this browser uses (Styling section) -->
 
-  <!-- Your existing scripts -->
+  <!-- Line drawings of the design system (hero waves, section rules) -->
+  <script type="module" src="https://corentingautier.dev/design-system/lines.js"></script>
+
+  <!-- Code highlighting, coloured by main.scss -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.6.0/highlight.min.js"></script>
   <script>hljs.highlightAll();</script>
 </body>
