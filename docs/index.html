@@ -66,7 +66,7 @@
       "license": "https://opensource.org/licenses/MIT"
     }
   </script>
-  <script type="module" crossorigin src="./assets/index-FwsMfUFB.js"></script>
+  <script type="module" crossorigin src="./assets/index-Bw0DWvwS.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index.css">
 </head>
 
@@ -74,7 +74,7 @@
   <a class="skip-link" href="#content">Skip to content</a>
 
   <header class="site-header" grid="band">
-    <a class="wordmark" href="./" aria-label="Snap Carousel, home">
+    <a class="wordmark" flex="inline center" href="./" aria-label="Snap Carousel, home">
       <span class="wordmark__mark" aria-hidden="true">
         <svg viewBox="0 0 32 32" width="28" height="28">
           <path d="M5 11h9v10H5zM16 11h9v10h-9zM27 11h2v10h-2z" fill="currentColor" />
@@ -83,7 +83,7 @@
       <span>Snap Carousel</span>
     </a>
     <nav aria-label="Documentation">
-      <ul class="nav">
+      <ul class="nav" flex>
         <li><a href="#getting-started">Start</a></li>
         <li><a href="#basic-usage">Usage</a></li>
         <li><a href="#examples">Examples</a></li>
@@ -102,7 +102,7 @@
       <h1 class="hero__title" display>Snap <span mark>Carousel</span></h1>
       <svg class="hero__waves" data-waves="snap"></svg>
 
-      <ul class="hero__facts facts">
+      <ul class="hero__facts facts" flex="wrap">
         <li><span tag>core</span><strong>4 kB gzip</strong></li>
         <li><span tag>dependencies</span><strong>0</strong></li>
         <li><span tag>configured in</span><strong>HTML attributes</strong></li>
@@ -111,7 +111,7 @@
       <div class="hero__text">
         <p>A lightweight CSS scroll snap carousel. A zero-dependency custom element built on scroll-snap and
           scroll-padding, configured entirely through HTML attributes.</p>
-        <p class="links">
+        <p class="links" flex="wrap">
           <a href="https://github.com/corentin-gautier/snap-carousel" rel="noopener" target="_blank">Snap Carousel on GitHub</a>
           <a href="https://www.npmjs.com/package/snap-carousel.js" rel="noopener" target="_blank">npm</a>
           <span>by <a href="https://corentingautier.dev/">Corentin Gautier</a></span>
@@ -121,10 +121,10 @@
     </section>
 
     <aside class="support" grid="band" band aria-label="Support the project">
-      <div class="support__lead"><svg class="support__cup" viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path fill="currentColor" d="M2.5 5.5h15v7.5a5 5 0 0 1-5 5h-5a5 5 0 0 1-5-5z"/><path fill="none" stroke="currentColor" stroke-width="2" d="M17.5 8h1.25a2.75 2.75 0 0 1 0 5.5H17.5"/><path fill="#ff5e5b" d="M10 15c-2-1.3-3.6-2.7-3.6-4.4a1.9 1.9 0 0 1 3.6-.9 1.9 1.9 0 0 1 3.6.9c0 1.7-1.6 3.1-3.6 4.4z"/></svg><p subtitle>Enjoying Snap Carousel?</p></div>
+      <div class="support__lead" flex="center"><svg class="support__cup" viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path fill="currentColor" d="M2.5 5.5h15v7.5a5 5 0 0 1-5 5h-5a5 5 0 0 1-5-5z"/><path fill="none" stroke="currentColor" stroke-width="2" d="M17.5 8h1.25a2.75 2.75 0 0 1 0 5.5H17.5"/><path fill="#ff5e5b" d="M10 15c-2-1.3-3.6-2.7-3.6-4.4a1.9 1.9 0 0 1 3.6-.9 1.9 1.9 0 0 1 3.6.9c0 1.7-1.6 3.1-3.6 4.4z"/></svg><p subtitle>Enjoying Snap Carousel?</p></div>
       <div class="support__body">
         <p>Snap Carousel is free and open source. If it saves you time on your projects, you can support its development with a coffee on Ko-fi. Thank you!</p>
-        <a class="button" href="https://ko-fi.com/corentingautier" rel="noopener" target="_blank">Support me on Ko-fi →</a>
+        <a class="button" flex="inline center" href="https://ko-fi.com/corentingautier" rel="noopener" target="_blank">Support me on Ko-fi →</a>
       </div>
     </aside>
 
@@ -195,7 +195,7 @@
         <h2 section-title>Examples</h2>
         <div>
           <p muted>Real-world examples and use cases</p>
-          <ul class="links">
+          <ul class="links" flex="wrap">
             <li><a href="#product-showcase">Product Showcase</a></li>
             <li><a href="#testimonials">Testimonials</a></li>
             <li><a href="#image-gallery">Image Gallery</a></li>
@@ -423,7 +423,7 @@
                 <div class="details">
                   <h3>Modern City Apartment</h3>
                   <p class="price">$850,000</p>
-                  <div class="specs">
+                  <div class="specs" flex="wrap">
                     <span>3 beds</span>
                     <span>2 baths</span>
                     <span>1,500 sq ft</span>
@@ -446,7 +446,7 @@
                 <div class="details">
                   <h3>Luxury Beachfront Villa</h3>
                   <p class="price">$2,500,000</p>
-                  <div class="specs">
+                  <div class="specs" flex="wrap">
                     <span>5 beds</span>
                     <span>4 baths</span>
                     <span>3,200 sq ft</span>
@@ -469,7 +469,7 @@
                 <div class="details">
                   <h3>Spacious Family Home</h3>
                   <p class="price">$675,000</p>
-                  <div class="specs">
+                  <div class="specs" flex="wrap">
                     <span>4 beds</span>
                     <span>3 baths</span>
                     <span>2,400 sq ft</span>
@@ -1513,115 +1513,115 @@
       <ul class="options">
         <li>
           <h3><code>displayed</code></h3>
-          <ul class="chips"><li>number</li></ul>
+          <ul class="chips" flex="wrap"><li>number</li></ul>
           <p>Number of items visible in the viewport at once.</p>
           <p tag>Default: <code>1</code></p>
         </li>
         <li>
           <h3><code>per-page</code></h3>
-          <ul class="chips"><li>number</li></ul>
+          <ul class="chips" flex="wrap"><li>number</li></ul>
           <p>Number of items to scroll per navigation action.</p>
           <p tag>Default: <code>1</code></p>
         </li>
         <li>
           <h3><code>gap</code></h3>
-          <ul class="chips"><li>string</li></ul>
+          <ul class="chips" flex="wrap"><li>string</li></ul>
           <p>Space between carousel items (CSS units, e.g., "1rem", "16px").</p>
           <p tag>Default: <code>"0"</code></p>
         </li>
         <li>
           <h3><code>padding</code></h3>
-          <ul class="chips"><li>string</li></ul>
+          <ul class="chips" flex="wrap"><li>string</li></ul>
           <p>Inline Padding around the carousel viewport (CSS units, you can specify both left and right padding e.g., "0px 4rem").</p>
           <p tag>Default: <code>"0"</code></p>
         </li>
         <li>
           <h3><code>controls</code></h3>
-          <ul class="chips"><li>boolean</li></ul>
+          <ul class="chips" flex="wrap"><li>boolean</li></ul>
           <p>Show previous/next navigation buttons.</p>
           <p tag>Default: <code>false</code></p>
         </li>
         <li>
           <h3><code>nav</code></h3>
-          <ul class="chips"><li>boolean</li></ul>
+          <ul class="chips" flex="wrap"><li>boolean</li></ul>
           <p>Show navigation dots for direct slide access.</p>
           <p tag>Default: <code>false</code></p>
         </li>
         <li>
           <h3><code>pager</code></h3>
-          <ul class="chips"><li>boolean</li></ul>
+          <ul class="chips" flex="wrap"><li>boolean</li></ul>
           <p>Show current/total slides counter (e.g., "1 / 5").</p>
           <p tag>Default: <code>false</code></p>
         </li>
         <li>
           <h3><code>prev-label</code></h3>
-          <ul class="chips"><li>string</li></ul>
+          <ul class="chips" flex="wrap"><li>string</li></ul>
           <p>Text and accessible name of the default previous button. <a href="#localized-labels">Example</a>.</p>
           <p tag>Default: <code>"Previous"</code></p>
         </li>
         <li>
           <h3><code>next-label</code></h3>
-          <ul class="chips"><li>string</li></ul>
+          <ul class="chips" flex="wrap"><li>string</li></ul>
           <p>Text and accessible name of the default next button.</p>
           <p tag>Default: <code>"Next"</code></p>
         </li>
         <li>
           <h3><code>pager-separator</code></h3>
-          <ul class="chips"><li>string</li></ul>
+          <ul class="chips" flex="wrap"><li>string</li></ul>
           <p>Text between the current and total page numbers of the pager, e.g. <code>" of "</code>.</p>
           <p tag>Default: <code>" / "</code></p>
         </li>
         <li>
           <h3><code>loop</code></h3>
-          <ul class="chips"><li>boolean</li></ul>
+          <ul class="chips" flex="wrap"><li>boolean</li></ul>
           <p>Wrap from the last page to the first and back. Without it, navigation stops at the ends (autoplay still rewinds).</p>
           <p tag>Default: <code>false</code></p>
         </li>
         <li>
           <h3><code>autoplay</code></h3>
-          <ul class="chips"><li>number</li></ul>
+          <ul class="chips" flex="wrap"><li>number</li></ul>
           <p>Autoplay interval in milliseconds (0 to disable).</p>
           <p tag>Default: <code>0</code></p>
         </li>
         <li>
           <h3><code>use-pause</code></h3>
-          <ul class="chips"><li>boolean</li></ul>
+          <ul class="chips" flex="wrap"><li>boolean</li></ul>
           <p>Pause autoplay on hover and while the carousel has focus.</p>
           <p tag>Default: <code>true</code></p>
         </li>
         <li>
           <h3><code>behavior</code></h3>
-          <ul class="chips"><li>string</li></ul>
+          <ul class="chips" flex="wrap"><li>string</li></ul>
           <p>Scroll behavior ("smooth" or "auto").</p>
           <p tag>Default: <code>"smooth"</code></p>
         </li>
         <li>
           <h3><code>stop</code></h3>
-          <ul class="chips"><li>boolean</li></ul>
+          <ul class="chips" flex="wrap"><li>boolean</li></ul>
           <p>Force stopping at each step. (scroll-snap-stop: always)</p>
           <p tag>Default: <code>false</code></p>
         </li>
         <li>
           <h3><code>vertical</code></h3>
-          <ul class="chips"><li>boolean</li></ul>
+          <ul class="chips" flex="wrap"><li>boolean</li></ul>
           <p>Enable vertical scrolling mode instead of horizontal.</p>
           <p tag>Default: <code>false</code></p>
         </li>
         <li>
           <h3><code>responsive</code></h3>
-          <ul class="chips"><li>array</li></ul>
+          <ul class="chips" flex="wrap"><li>array</li></ul>
           <p>Settings applied above a viewport width (e.g., responsive='[{"breakpoint": "1024", "settings": {"displayed": "2"}}]'). Option names are camelCase inside settings, e.g. <code>perPage</code>, <code>prevLabel</code>.</p>
           <p tag>Default: <code>[]</code></p>
         </li>
         <li>
           <h3><code>scrollbar</code></h3>
-          <ul class="chips"><li>boolean</li></ul>
+          <ul class="chips" flex="wrap"><li>boolean</li></ul>
           <p>Show scrollbar.</p>
           <p tag>Default: <code>false</code></p>
         </li>
         <li>
           <h3><code>sync</code></h3>
-          <ul class="chips"><li>string</li></ul>
+          <ul class="chips" flex="wrap"><li>string</li></ul>
           <p>CSS selector for the carousel to sync with.</p>
           <p tag>Default: <code>null</code></p>
         </li>
