@@ -215,18 +215,20 @@
         </div>
         <div class="example__body prose">
           <pre><code class="language-html">&lt;snap-carousel
-  displayed="3"
-  per-page="2"
+  displayed="1"
+  per-page="1"
   gap="1rem"
   padding="2rem"
   controls
   nav
   loop
+  responsive='[{"breakpoint": 768, "settings": {"displayed": 3, "perPage": 2}}]'
 &gt;
 ...
 &lt;/snap-carousel&gt;</code></pre>
         </div>
-        <snap-carousel displayed="3" per-page="2" gap="1rem" padding="2rem" controls nav loop>
+        <snap-carousel displayed="1" per-page="1" gap="1rem" padding="2rem" controls nav loop
+          responsive='[{"breakpoint": 768, "settings": {"displayed": 3, "perPage": 2}}]'>
           <ul slot="scroller" style="padding-block: 1rem;">
             <li>
               <div class="product-card">
@@ -389,17 +391,19 @@
         </div>
         <div class="example__body prose">
           <pre><code class="language-html">&lt;snap-carousel
-  displayed="2"
+  displayed="1"
   per-page="1"
   gap="2rem"
   controls
   nav
   class="property-listings"
+  responsive='[{"breakpoint": 768, "settings": {"displayed": 2}}]'
 &gt;
 ...
 &lt;/snap-carousel&gt;</code></pre>
         </div>
-        <snap-carousel displayed="2" per-page="1" gap="2rem" controls nav class="property-listings">
+        <snap-carousel displayed="1" per-page="1" gap="2rem" controls nav class="property-listings"
+          responsive='[{"breakpoint": 768, "settings": {"displayed": 2}}]'>
           <ul slot="scroller">
             <li>
               <div class="property-card">
@@ -481,17 +485,19 @@
         </div>
         <div class="example__body prose">
           <pre><code class="language-html">&lt;snap-carousel
-  displayed="3"
+  displayed="1"
   per-page="1"
   gap="2rem"
   controls
   nav
   class="comparison-table"
+  responsive='[{"breakpoint": 768, "settings": {"displayed": 3}}]'
 &gt;
 ...
 &lt;/snap-carousel&gt;</code></pre>
         </div>
-        <snap-carousel displayed="3" per-page="1" gap="2rem" controls nav class="comparison-table">
+        <snap-carousel displayed="1" per-page="1" gap="2rem" controls nav class="comparison-table"
+          responsive='[{"breakpoint": 768, "settings": {"displayed": 3}}]'>
           <ul slot="scroller" style="padding-block: 1rem;">
             <li>
               <div class="product-comparison">
@@ -617,18 +623,20 @@
         </div>
         <div class="example__body prose">
           <pre><code class="language-html">&lt;snap-carousel
-    displayed="3"
-    per-page="3"
+    displayed="1"
+    per-page="1"
     gap="1rem"
     padding="0 2rem"
     controls
     nav
     class="film-carousel"
+    responsive='[{"breakpoint": 768, "settings": {"displayed": 3, "perPage": 3}}]'
 &gt;
 ...
 &lt;/snap-carousel&gt;</code></pre>
         </div>
-        <snap-carousel displayed="3" per-page="3" gap="1rem" padding="0 2rem" controls nav class="film-carousel">
+        <snap-carousel displayed="1" per-page="1" gap="1rem" padding="0 2rem" controls nav class="film-carousel"
+          responsive='[{"breakpoint": 768, "settings": {"displayed": 3, "perPage": 3}}]'>
           <ul slot="scroller">
             <li>
               <div class="film-card">
